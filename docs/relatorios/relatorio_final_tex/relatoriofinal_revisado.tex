@@ -72,496 +72,496 @@
 \providecommand{\tightlist}{\setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
 
 \begin{document}
-	\begin{center}
-		{\Large\bfseries Relatório Final}
-	\end{center}
-	\vspace{0.2em}
-	
-	\section*{Grupo}
-	\begin{itemize}
-		\item \textbf{Integrantes:} Guilherme Nascimento Braga, Keila Kaori Horiye, Luanna Garla
-		\item \textbf{Título do projeto:} Redes Neurais Convolucionais Explicáveis na Classificação de Imagens de Resíduos
-	\end{itemize}
-	
-	\section{Introdução}\label{introduuxe7uxe3o}
-	
-	A geração global de resíduos foi de 2,1 bilhões de toneladas em 2023 e estima-se que alcance 3,4 bilhões até 2050 \cite{kaza2018}. Na prática, a triagem desse material ainda depende significativamente de trabalho manual, o que consome tempo, expõe trabalhadores a condições insalubres e está sujeito a falhas humanas. Nos últimos anos, diversos estudos passaram a utilizar \emph{Machine Learning} (ML) e \emph{Deep Learning} (DL) para classificar e detectar resíduos em imagens \cite{fotovvatikhah2025,bawankule2023,shourie2024}. No entanto, a revisão sistemática de Fotovvatikhah \emph{et al}. \cite{fotovvatikhah2025} mostra uma limitação recorrente: a maioria dos trabalhos treina e avalia o modelo em uma única base de dados, reportando apenas métricas dentro daquele mesmo conjunto. Os trabalhos de Bawankule \emph{et al}. \cite{bawankule2023} (cuja base de 12 classes foi o ponto de partida deste projeto) e de Shourie \emph{et al}. \cite{shourie2024} seguem exatamente esse padrão. A partir disso, identificamos dois problemas principais que guiaram este projeto.
-	
-	O primeiro é a falta de integração entre os conjuntos de dados disponíveis. As bases públicas variam na resolução das imagens, no número de classes e na forma como as fotos foram tiradas. Além disso, as bases podem utilizar nomenclaturas diferentes para representar um mesmo material. Por exemplo, uma pode utilizar o termo `\emph{Cardboard}', enquanto outra utiliza `\emph{Paperboard}'. Quando o modelo treina em uma única base, pode acabar aprendendo padrões específicos daquele conjunto de dados, como o tipo de fundo, iluminação ou enquadramento, e apresenta dificuldades ao classificar imagens de outras fontes \cite{babe2025,geirhos2020}. Além disso, uma mesma foto pode aparecer em bases diferentes, contaminando a divisão entre treino e teste.
-	
-	O segundo problema é a falta de transparência desses modelos, que funcionam como uma caixa-preta. Uma acurácia alta não mostra por que o modelo acertou e nem ajuda a entender quando ele erra. Em uma tarefa em que descartar o material no lugar errado gera impacto ambiental e econômico, não poder auditar a decisão do modelo dificulta a confiança e a aplicação prática.
-	
-	Nosso objetivo geral foi construir e avaliar um classificador de resíduos baseado em redes neurais convolucionais que conseguisse generalizar bem entre bases diferentes e, ao mesmo tempo, fosse capaz de explicar suas decisões. Para isso, definimos quatro objetivos específicos: (i) montar um conjunto de dados integrado, com rótulos padronizados e sem vazamento entre treino, validação e teste; (ii) investigar as decisões do modelo utilizando Grad-CAM; (iii) comparar arquiteturas de redes convolucionais sob as mesmas regras; e (iv) desenvolver um protocolo de avaliação entre bases diferentes.
-	
-	Como resultado, desenvolvemos um \emph{pipeline} reprodutível que reúne e limpa mais de 35 mil imagens de quatro fontes, eliminando duplicatas e rótulos conflitantes para formar um conjunto de 15.707 imagens em oito categorias. Aplicamos Grad-CAM à EfficientNet-B0 em imagens de todas as bases analisadas, investigando as regiões que influenciaram as predições. Também estabelecemos um protocolo de avaliação cruzada com dois conjuntos externos inéditos, para analisar a generalização e o impacto de classes desconhecidas. Por fim, comparamos EfficientNet-B0, MobileNetV2 e ResNet18 e implantamos o modelo final em um aplicativo Android com inferência local.
-	
-	\section{Fundamentação Teórica e Trabalhos Relacionados}
-	
-	Esta seção apresenta a classificação de imagens, o aprendizado por transferência, o Grad-CAM e os trabalhos relacionados.
-	
-	\subsection{Classificação, transferência e Grad-CAM}\label{classificauxe7uxe3o-transferuxeancia-e-grad-cam}
-	
-	O problema consiste em classificar uma imagem colorida $x_q$ em uma de oito categorias de resíduos ($Y=\{1,\ldots,8\}$), utilizando uma rede neural convolucional (CNN) treinada com entropia cruzada.
-	
-	Como as classes apresentam quantidades diferentes de imagens, adotamos o Macro-F1 como principal critério de seleção (Seção 4.3), pois atribui o mesmo peso a todas elas. Também investigamos a generalização entre fontes, cenário conhecido como mudança de domínio (\emph{domain shift}), no qual diferenças de iluminação, resolução, enquadramento e contexto podem comprometer o desempenho. A avaliação cruzada mede
-	exatamente essa transferência, e por isso garantir que não haja imagens repetidas entre treino e teste é parte essencial do método
-	
-	Todas as redes utilizaram pesos pré-treinados na ImageNet-1k e foram treinadas em duas etapas: três épocas com o \emph{backbone} congelado, ajustando apenas a camada final (\emph{warmup}), seguidas do descongelamento completo (\emph{fine-tuning}). O aquecimento inicial reduz o risco de grandes gradientes prejudicarem os filtros visuais já aprendidos \cite{howardruder2018}.
-	
-	Para interpretar as decisões, utilizamos o Grad-CAM \cite{selvaraju2017}, que gera mapas de calor das regiões que mais influenciaram a classificação. Seja \(y^c\) a pontuação da classe antes do \textit{softmax}, \(A^k\) o \(k\)-ésimo mapa da última camada convolucional e \(Z\) o número de posições espaciais. Os pesos são:
-	
-	\[
+\begin{center}
+	{\Large\bfseries Relatório Final}
+\end{center}
+\vspace{0.2em}
+
+\section*{Grupo}
+\begin{itemize}
+	\item \textbf{Integrantes:} Guilherme Nascimento Braga, Keila Kaori Horiye, Luanna Garla
+	\item \textbf{Título do projeto:} Redes Neurais Convolucionais Explicáveis na Classificação de Imagens de Resíduos
+\end{itemize}
+
+\section{Introdução}\label{introduuxe7uxe3o}
+
+A geração global de resíduos foi de 2,1 bilhões de toneladas em 2023 e estima-se que alcance 3,4 bilhões até 2050 \cite{kaza2018}. Na prática, a triagem desse material ainda depende significativamente de trabalho manual, o que consome tempo, expõe trabalhadores a condições insalubres e está sujeito a falhas humanas. Nos últimos anos, diversos estudos passaram a utilizar \emph{Machine Learning} (ML) e \emph{Deep Learning} (DL) para classificar e detectar resíduos em imagens \cite{fotovvatikhah2025,bawankule2023,shourie2024}. No entanto, a revisão sistemática de Fotovvatikhah \emph{et al}. \cite{fotovvatikhah2025} mostra uma limitação recorrente: a maioria dos trabalhos treina e avalia o modelo em uma única base de dados, reportando apenas métricas dentro daquele mesmo conjunto. Os trabalhos de Bawankule \emph{et al}. \cite{bawankule2023} (cuja base de 12 classes foi o ponto de partida deste projeto) e de Shourie \emph{et al}. \cite{shourie2024} seguem exatamente esse padrão. A partir disso, identificamos dois problemas principais que guiaram este projeto.
+
+O primeiro é a falta de integração entre os conjuntos de dados disponíveis. As bases públicas variam na resolução das imagens, no número de classes e na forma como as fotos foram tiradas. Além disso, as bases podem utilizar nomenclaturas diferentes para representar um mesmo material. Por exemplo, uma pode utilizar o termo `\emph{Cardboard}', enquanto outra utiliza `\emph{Paperboard}'. Quando o modelo treina em uma única base, pode acabar aprendendo padrões específicos daquele conjunto de dados, como o tipo de fundo, iluminação ou enquadramento, e apresenta dificuldades ao classificar imagens de outras fontes \cite{babe2025,geirhos2020}. Além disso, uma mesma foto pode aparecer em bases diferentes, contaminando a divisão entre treino e teste.
+
+O segundo problema é a falta de transparência desses modelos, que funcionam como uma caixa-preta. Uma acurácia alta não mostra por que o modelo acertou e nem ajuda a entender quando ele erra. Em uma tarefa em que descartar o material no lugar errado gera impacto ambiental e econômico, não poder auditar a decisão do modelo dificulta a confiança e a aplicação prática.
+
+Nosso objetivo geral foi construir e avaliar um classificador de resíduos baseado em redes neurais convolucionais que conseguisse generalizar bem entre bases diferentes e, ao mesmo tempo, fosse capaz de explicar suas decisões. Para isso, definimos quatro objetivos específicos: (i) montar um conjunto de dados integrado, com rótulos padronizados e sem vazamento entre treino, validação e teste; (ii) investigar as decisões do modelo utilizando Grad-CAM; (iii) comparar arquiteturas de redes convolucionais sob as mesmas regras; e (iv) desenvolver um protocolo de avaliação entre bases diferentes.
+
+Como resultado, desenvolvemos um \emph{pipeline} reprodutível que reúne e limpa mais de 35 mil imagens de quatro fontes, eliminando duplicatas e rótulos conflitantes para formar um conjunto de 15.707 imagens em oito categorias. Aplicamos Grad-CAM à EfficientNet-B0 em imagens de todas as bases analisadas, investigando as regiões que influenciaram as predições. Também estabelecemos um protocolo de avaliação cruzada com dois conjuntos externos inéditos, para analisar a capacidade de generalização dos modelos. Por fim, comparamos EfficientNet-B0, MobileNetV2 e ResNet18 e implantamos o modelo final em um aplicativo Android com inferência local.
+
+\section{Fundamentação Teórica e Trabalhos Relacionados}
+
+Esta seção apresenta a classificação de imagens, o aprendizado por transferência, o Grad-CAM e os trabalhos relacionados.
+
+\subsection{Classificação, transferência e Grad-CAM}\label{classificauxe7uxe3o-transferuxeancia-e-grad-cam}
+
+O problema consiste em classificar uma imagem colorida $x_q$ em uma de oito categorias de resíduos ($Y=\{1,\ldots,8\}$), utilizando uma rede neural convolucional (CNN) treinada com entropia cruzada.
+
+Como as classes apresentam quantidades diferentes de imagens, adotamos o Macro-F1 como principal critério de seleção (Seção 4.3), pois atribui o mesmo peso a todas elas. Também investigamos a generalização entre fontes, cenário conhecido como mudança de domínio (\emph{domain shift}), no qual diferenças de iluminação, resolução, enquadramento e contexto podem comprometer o desempenho. A avaliação entre fontes mede
+exatamente essa transferência, e para esse fim, garantir que não haja imagens repetidas entre treino e teste é parte essencial do método
+
+Todas as redes utilizaram pesos pré-treinados no conjunto de dados ImageNet-1k \cite{russakovsky2015imagenet} e foram treinadas em duas etapas: três épocas com o \emph{backbone} congelado, ajustando apenas a camada final (\emph{warmup}), seguidas do descongelamento completo (\emph{fine-tuning}). O \emph{warmup} inicial reduz o risco de grandes gradientes prejudicarem os filtros visuais já aprendidos pelo modelo base do \emph{transfer learning}\cite{howardruder2018}.
+
+Para interpretar as decisões, utilizamos o Grad-CAM \cite{selvaraju2017}, que gera mapas de calor das regiões que mais influenciaram a classificação. Seja \(y^c\) a pontuação da classe antes do \textit{softmax}, \(A^k\) o \(k\)-ésimo mapa da última camada convolucional e \(Z\) o número de posições espaciais. Os pesos são:
+
+\[
 	\alpha_k^c = \frac{1}{Z}\sum_i\sum_j
 	\frac{\partial y^c}{\partial A_{ij}^k},
-	\]
-	
-	e o mapa de calor é:
-	
-	\[
+\]
+
+e o mapa de calor é:
+
+\[
 	L^c_{\text{Grad-CAM}} =
 	\operatorname{ReLU}\left(\sum_k \alpha_k^c A^k\right).
 	\tag{1}
-	\]
-	
-	Nas três arquiteturas, a camada de classificação é linear e sucede o \emph{pooling} global. Assim, os pesos de importância coincidem com a linha $c$ da matriz de pesos da camada final, permitindo calcular o mapa no celular sem retropropagação (\textit{autograd}):
-	
-	\[
+\]
+
+Nas três arquiteturas, a camada de classificação é linear e sucede o \emph{pooling} global. Assim, os pesos de importância coincidem com a linha $c$ da matriz de pesos da camada final, permitindo calcular o mapa no celular sem retropropagação (\textit{autograd}):
+
+\[
 	L_c = \operatorname{ReLU}\left(\sum_k W_{c,k}F_k\right).
-	\]
-	
-	\subsection{Trabalhos relacionados}\label{trabalhos-relacionados}
-	
-	A comparação entre estudos é difícil devido às diferenças entre bases, classes e métricas. Babé \emph{et al.} \cite{babe2025}  testaram uma abordagem parecida com a nossa, treinando em uma de cinco bases e avaliaram nas demais, observando que aumentos de dados simples não foram suficientes para melhorar a generalização. Single \emph{et al.} \cite{single2023} demonstraram o impacto da mudança de cenário no RealWaste: modelos treinados em imagens de estúdio caíram para cerca de 50\% em ambiente real, enquanto o treinamento com fotos reais atingiu 89,19\%. O TrashBox \cite{kumsetty2022}, por sua vez, explora resíduos em cenários mais bagunçados e com vários elementos no fundo.
-	
-	Geirhos \emph{et al.} \cite{geirhos2020} descrevem essas falhas como aprendizado de atalhos: a rede aprende pistas do conjunto de treino, como texturas de fundo e enquadramento, que não se mantêm em outras bases. No contexto de resíduos, Azzahra \emph{et al.} \cite{azzahra2026} observaram que remover o fundo piorou a acurácia de um classificador de seis classes, indicando que o contexto visual também pode ser relevante. Iniciativas como o GlobalWasteData \cite{ijaz2026} já integram cerca de vinte bases, totalizando 89.807 imagens em 14 categorias.
-	
-	Nosso diferencial está no protocolo: a integração garante isolamento entre clusters de conteúdo e impede que imagens de uma fonte de teste apareçam no treino de outra. Além disso, utilizamos Grad-CAM para auditar vieses de fundo e orientar a reconstrução dos dados, e não apenas ilustrar acertos.
-	
-	\section{Pipeline e Métodos Propostos}\label{pipeline-e-muxe9todos-propostos}
-	
-	A contribuição não é uma nova arquitetura, mas um \emph{pipeline} de três etapas: integração e limpeza sem vazamento, treinamento com avaliação cruzada e explicabilidade. O fluxo foi organizado em cinco estágios no DVC (indexação, curadoria, deduplicação e divisão, treino e avaliação). Um registro global determina a divisão de cada grupo entre treino, validação e teste, mantendo a mesma separação nas versões por fonte e no conjunto combinado.
-	
-	\subsection{Harmonização de rótulos e curadoria semântica}\label{harmonizauxe7uxe3o-de-ruxf3tulos-e-curadoria-semuxe2ntica}
-	
-	As quatro bases escolhidas usavam nomes diferentes para o mesmo material e, às vezes, o mesmo nome para materiais diferentes. Primeiro, unificamos os sinônimos (tin\textbackslash{}\_can foi mapeado para metal; bottle e soft\textbackslash{}\_plastic para plastic), removemos classes heterogêneas ou sem padrão e isolamos materiais que apareciam diluídos em outras classes.
-	
-	A inspeção manual identificou dois problemas: no TrashBox, 409 bitucas de cigarro estavam rotuladas como plastic; e embalagens longa vida (UHT) apareciam como tetra\_pack no Roboflow, mas como paper ou cardboard nas demais bases. Como distinguir papel, papelão e embalagens longa vida é importante para a tarefa, esses rótulos precisavam ser corrigidos.
-	
-	Para isso, utilizamos o CLIP \cite{radford2021} (ViT-B/32, em modo zero-shot), que compara imagens e descrições textuais sem treinamento de um novo classificador. Definimos \emph{prompts} por classe, calculamos a média dos vetores de texto normalizados e a similaridade de cosseno com cada imagem, seguida de \emph{softmax}. Após inspeção manual dos casos duvidosos, adotamos limiares de 0,990 para embalagens longa vida (132 imagens revisadas, principalmente caixas de papelão) e 0,389 para bitucas, usando plastic como classe de contraste. O processo criou a classe tetra\_pack em todas as bases, com 1.317 imagens no combinado (923 treino, 197 validação e 197 teste), e isolou as 409 bitucas em cigarette\_butt, fora do conjunto combinado. A revisão manual permaneceu essencial nos casos incertos.
-	
-	\subsection{Deduplicação e divisão global}\label{deduplicauxe7uxe3o-e-divisuxe3o-global}
-	
-	A mesma foto podia aparecer em bases diferentes, com outro nome, redimensionada ou recomprimida. Para impedir que imagens iguais fossem separadas entre treino e teste, indexamos o acervo com três assinaturas: MD5, para arquivos idênticos; dHash \cite{krawetz2013}, baseado nas diferenças de brilho entre pixels vizinhos; e pHash \cite{zauner2010}, baseado nas frequências da imagem. Consideramos equivalentes hashes com distância de Hamming de até 1. Imagens com o mesmo MD5 ou com dHash e pHash dentro desse limite foram reunidas em clusters identificados pelo menor MD5.
-	
-	A divisão global 70/15/15 (treino, validação e teste) foi feita por grupo, preservando as proporções das classes e da base principal de cada grupo. Grupos com rótulos conflitantes foram excluídos integralmente (31 grupos, 83 imagens). Ao todo, indexamos 35.603 imagens em 32.482 grupos, dos quais 3.121 correspondiam a cópias ou variações. Após as exclusões, restaram 32.451 grupos e 35.520 imagens: 22.717 grupos de treino, 4.867 de validação e 4.867 de teste. O DVC registrou as divisões e versões dos dados, e um script verifica automaticamente possíveis vazamentos entre os conjuntos.
-	
-	\subsection{Treinamento, balanceamento e otimização}\label{treinamento-balanceamento-e-otimizauxe7uxe3o}
-	
-	O treinamento utilizou imagens de entrada 224 \(\times\) 224, lote 256, AdamW (taxas de \(3 \times 10^{-4}\) no \emph{backbone} e \(1 \times 10^{-3}\) na camada final), \emph{weight decay} de \(10^{-4}\), corte de gradiente em 5,0, \emph{label smoothing} de 0,1, precisão mista e semente 42. Cada modelo treinou por até 30 épocas, com três de \emph{warmup}, e \emph{early stopping} após cinco épocas sem melhora no Macro-F1 de validação.
-	
-	No treino, aplicamos recorte aleatório (escala 0,6--1,0), espelhamento horizontal, rotação de até \(15^\circ\), variação de cor, escala de cinza (0,05) e \emph{random erasing} (0,2). Na avaliação, usamos redimensionamento para 255 pixels, recorte central de 224 e normalização ImageNet. O desbalanceamento foi tratado apenas no treino, com WeightedRandomSampler e pesos proporcionais a \(1/n_c^\alpha\): \(\alpha=0\) no combinado (razão 2,31), 0,5 no TrashBox (5,9) e 0,75 no Kaggle (15,9).
-	
-	Para avaliar os hiperparâmetros, utilizamos Optuna \cite{akiba2019}, com amostrador TPE e podador \emph{MedianPruner}. Foram 20 tentativas de até 12 épocas, avaliadas pelo Macro-F1 de validação. A melhor configuração (tentativa 13) utilizou taxas de \(2,21 \times 10^{-4}\) no \emph{backbone} e \(4,92 \times 10^{-4}\) na saída, \emph{weight decay} de \(6,66 \times 10^{-6}\), \emph{label smoothing} de 0,197, \(\alpha=0,809\), lote 16 e imagens de 256 pixels. A busca, inicialmente planejada para \emph{log loss}, passou a utilizar Macro-F1 por ser a métrica principal e mais adequada ao desbalanceamento.
-	
-	\subsection{Explicabilidade e implantação}\label{explicabilidade-e-implantauxe7uxe3o}
-	
-	Aplicamos Grad-CAM à EfficientNet-B0 desde as etapas iniciais, utilizando os mapas da última camada convolucional: 1.280 mapas de dimensão \(7 \times 7\). A análise auxiliou na investigação de erros e no acompanhamento das regiões que influenciavam as predições.
-	
-	Para disponibilizar a funcionalidade em dispositivos móveis, exportamos o modelo final para ONNX, incluindo saídas para os mapas de ativação e pesos da camada de classificação. O aplicativo Android, realiza inferência local, sem internet, com ONNX Runtime Mobile. Ele exibe as três classes mais prováveis e sobrepõe à imagem o mapa de calor do Grad-CAM.
-	
-	\section{Metodologia}\label{metodologia}
-	
-	\subsection{Conjuntos de dados}\label{conjuntos-de-dados}
-	
-	A Tabela~\ref{tab:datasets} resume as quatro bases após a curadoria. As versões por fonte totalizam 35.520 imagens, mas o conjunto combinado não corresponde à soma bruta, pois imagens equivalentes podem aparecer em mais de uma base. O TrashNet \cite{thung2016}, com poucas amostras e muitas imagens semelhantes às demais fontes, foi utilizado apenas no combinado. O Roboflow \cite{roboflow_waste}, base de Bawankule \emph{et al.} \cite{bawankule2023}, foi convertido de anotações YOLO para pastas de classificação. Após remover imagens corrompidas, sem anotações ou com múltiplos objetos rotulados, e padronizar os nomes, restaram 9.307 imagens em nove classes.
-	
-	\begin{longtable}[]{@{}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2262}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1071}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1190}}@{}}
-		\caption{Quantidade de imagens por base de dados e divisão experimental após a curadoria.}\label{tab:datasets}\\
-		\toprule\noalign{}
-		\begin{minipage}[b]{\linewidth}\raggedright
-			Base de dados
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Número de classes
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Número de imagens
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Treinamento~
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Validação
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Teste~
-		\end{minipage} \\
-		\midrule\noalign{}
-		\endhead
-		\bottomrule\noalign{}
-		\endlastfoot
-		TrashNet \cite{thung2016} & 6 & 2.356 & 1.680 & 322 & 354 \\
-		Kaggle Garbage \cite{kaggle_garbage} & 6 & 9.854 & 6.899 & 1.478 & 1.477 \\
-		TrashBox \cite{kumsetty2022} & 9 & 14.003 & 9.806 & 2.098 & 2.099 \\
-		Roboflow Waste \cite{roboflow_waste} & 9 & 9.307 & 6.513 & 1.402 & 1.392 \\
-		Total das projeções & -- & 35.520 & 24.898 & 5.300 & 5.322 \\
-		\textbf{Combinado} & \textbf{8} & \textbf{15.707} & \textbf{9.509} & \textbf{1.986} & \textbf{4.212} \\
-	\end{longtable}
-	
-	No conjunto combinado, o treino foi balanceado pegando a mesma quantidade de imagens por fonte em cada classe (limitado pela fonte com menos fotos), o que reduziu a	diferença entre a maior e a menor classe para uma razão de 2,31. O conjunto de teste, por outro lado, junta todos os grupos de teste sem balanceamento artificial: são 4.212 imagens	(1.235 de plastic, 434 de cardboard, 486 de glass, 437 de medical, 664 de metal, 319 de organic, 440 de paper e 197 de tetra\_pack), refletindo a distribuição real dos dados.
-	
-	\subsection{Conjuntos externos e modelos comparados}\label{conjuntos-externos-e-modelos-comparados}
-	
-	Separamos dois conjuntos exclusivamente para teste final. O Garbage12 \cite{kaggle_garbage12}, com dez classes, ficou com 12.450 imagens após a remoção de 3.024 fotos (3.011 grupos) idênticas ou similares ao acervo, sendo 2.543 presentes no treino ou validação. O RealWaste \cite{single2023} contém 4.752 imagens em nove classes, capturadas em aterro real, sem sobreposição com nossas bases. O processo de hashes e o verificador independente confirmaram ausência de vazamento. Como as classes não coincidem integralmente (Garbage12 inclui battery, clothes, shoes e trash; RealWaste inclui misc\_trash, textile\_trash e vegetation), as métricas consideram as classes em comum.
-	
-	Comparamos três arquiteturas pré-treinadas na ImageNet-1k: \textbf{EfficientNet-B0} \cite{tan2019}, modelo principal, com 5,3 milhões de parâmetros e 0,39 GMACs; \textbf{MobileNetV2} \cite{sandler2018}, alternativa leve, com 3,5 milhões de parâmetros e 0,30 GMACs, cuja camada linear de 1.280 entradas permite o cálculo direto do Grad-CAM; e \textbf{ResNet18} \cite{he2016}, usada como \emph{baseline}, com 11,7 milhões de parâmetros e 1,81 GMACs. O MobileNetV3, previsto inicialmente, foi descartado porque sua projeção de 960 para 1.280 canais, seguida de Hardswish, impediria o cálculo direto do Grad-CAM sem \emph{autograd} no celular.
-	
-	\subsection{Medidas de avaliação}\label{medidas-de-avaliauxe7uxe3o}
-	
-	A acurácia mede a proporção geral de acertos; o F1 equilibra precisão e \emph{recall} por classe; e o Macro-F1 é a média desses valores, atribuindo o mesmo peso a cada classe. Adotamos o Macro-F1 como métrica principal devido ao desbalanceamento, acompanhado da acurácia balanceada (média do \emph{recall} por classe). O custo computacional é avaliado por parâmetros e operações (GMACs).
-	
-	Na avaliação cruzada, o modelo pode encontrar classes desconhecidas. Seja \(S=C_m\cap C_t\) o conjunto de classes em comum entre modelo e alvo, e \(E\) o conjunto de imagens do alvo pertencentes a classes conhecidas pelo modelo. Utilizamos:
-	
-	\begin{itemize}
-		\tightlist
-		\item \textbf{Acurácia balanceada restrita (BArestrita):} avalia apenas as classes em comum:
-		\[
-		\mathrm{BA}_{\mathrm{restrita}} =
-		\frac{1}{|S|}\sum_{c\in S}\frac{1}{n_c}
-		\sum_{q:y_q=c}
-		\mathbb{1}\left[
-		\arg\max_{k\in S}f_k(x_q)=c
-		\right].
-		\]
-		\item \textbf{Cobertura (cob):} fração de imagens do alvo que o modelo consegue nomear, \(\mathrm{cob}=|E|/n\).
-		\item \textbf{Acurácia de implantação (Accimpl):} utiliza a saída completa e conta classes desconhecidas como erros:
-		\[
-		\mathrm{Acc}_{\mathrm{impl}} =
-		\frac{1}{n}\sum_{q=1}^{n}
-		\mathbb{1}\left[
-		\arg\max_{k\in C_m}f_k(x_q)=y_q
-		\right]
-		=\mathrm{Acc}_{\mathrm{elegível}}\times\mathrm{cob}.
-		\]
-	\end{itemize}
-	
-	Para comparar os modelos em condições equivalentes, também calculamos a acurácia balanceada em subconjuntos fixos: quatro classes (cardboard, metal, paper e plastic) na avaliação interna e seis (cardboard, glass, metal, organic, paper e plastic) na externa.
-	
-	\subsection{Protocolo experimental}\label{protocolo-experimental}
-	
-	Na avaliação cruzada interna, treinamos quatro EfficientNet-B0 por 50 épocas, um por base (Kaggle com \(\alpha=0,75\), TrashBox com \(\alpha=0,5\), Roboflow e Combinado com \(\alpha=0\)). Cada modelo foi testado na própria base e em outros cinco alvos, totalizando 24 pares modelo \(\times\) alvo. Pares envolvendo o combinado são desdobramentos do próprio teste combinado e foram excluídos do \emph{ranking} de generalização. O verificador confirmou ausência de grupos em mais de uma divisão, e as métricas coincidiram com as registradas no treino (diferença 0,00000).
-	
-	Os limites de épocas variaram conforme o experimento: até 50 na avaliação cruzada e 30 na comparação entre arquiteturas, mantendo as demais configurações equivalentes. Os experimentos foram executados no Google Colab, com GPU NVIDIA L4, e registrados no MLflow, incluindo hiperparâmetros, métricas, artefatos e versões dos dados.
-	
-	\section{Resultados e Discussão}\label{resultados-e-discussuxe3o}
-	
-	\subsection{O problema da generalização}\label{o-problema-da-generalizauxe7uxe3o}
-	
-	O primeiro modelo foi treinado apenas no Roboflow, convertido para classificação (9.457 imagens em 12 classes, divisão 70/15/15). Atingiu 99,5\% de acurácia no teste da própria base (99\% em 50 épocas), mas caiu para 75\% no TrashBox e 1,5\% no TrashNet (seis acertos em 403 imagens de papelão). A queda indicou que o modelo aprendia características específicas das imagens e não dos resíduos.
-	
-	A Figura~\ref{fig:gradcam-antes} ilustra o problema: uma luva foi classificada corretamente, mas o Grad-CAM destacou o fundo cinza, longe do objeto. O modelo acertou utilizando um atalho visual, conforme descrito por Geirhos \emph{et al.} \cite{geirhos2020}. Isso motivou a reconstrução dos dados e a adoção de uma regra: não confiar apenas na acurácia sem verificar as regiões observadas pela rede.
-	
-	\begin{figure}[htbp]
-		\centering
-		\IfFileExists{fig/gradcam_antes.png}{\includegraphics[width=0.72\linewidth]{gradcam_antes.png}}{\fbox{\parbox[c][4cm][c]{0.72\linewidth}{\centering Inserir imagem: Grad-CAM antes da curadoria}}}
-		\caption{Grad-CAM de uma luva antes da curadoria. A predição está correta, mas a ativação se concentra no fundo cinza.}
-		\label{fig:gradcam-antes}
-	\end{figure}
-	
-	\subsection{Integração e desempenho no domínio de treino}\label{integrauxe7uxe3o-e-desempenho-no-domuxednio-de-treino}
-	
-	A reconstrução integrou quatro etapas: padronização em oito classes; curadoria com CLIP, retirando 409 bitucas de plastic e reunindo 1.317 embalagens longa vida; deduplicação de 35.603 imagens em 32.482 grupos; e divisão global por grupo, evitando duplicatas entre treino e teste.
-	
-	Nos treinos de 50 épocas, os modelos de base única tiveram bons resultados nos próprios testes: TrashBox, 0,923 de acurácia (Macro-F1 0,924; acurácia balanceada 0,926); Kaggle, 0,907 (0,898; 0,902); e Roboflow, 0,998 (0,998; 0,998). O resultado próximo de 100\% no Roboflow, em 1.392 imagens, sugere uma possível presença de atalhos visuais. O modelo combinado teve acurácia de 0,896, Macro-F1 de 0,904 e acurácia balanceada de 0,924, resultado coerente com seu teste de múltiplas fontes. Os erros mais comuns foram plastic/paper (93 imagens), plastic/glass (52) e plastic/metal (42), padrão observado também nas outras arquiteturas.
-	
-	\subsection{Avaliação cruzada entre domínios}\label{avaliauxe7uxe3o-cruzada-entre-domuxednios}
-	
-	A Tabela~\ref{tab:cross-domain} compara as bases nas quatro classes comuns. O modelo combinado obteve a maior média externa (0,798), seguido por Kaggle (0,771), TrashBox (0,743) e Roboflow (0,499). Os respectivos \emph{gaps} entre domínio de origem e domínios externos foram 0,113, 0,116, 0,196 e 0,497. O combinado possui apenas dois testes externos independentes (Garbage12 e RealWaste), pois os testes internos já integram seu conjunto. Incluir esses testes elevaria artificialmente sua média para 0,872, contra 0,751 do TrashBox, 0,733 do Kaggle e 0,506 do Roboflow; por isso, foram excluídos do \emph{ranking}.
-	
-	\begin{longtable}[]{@{}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1367}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1439}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2230}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.3597}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0360}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1007}}@{}}
-		\caption{Comparação entre domínios no subconjunto comum de quatro classes.}\label{tab:cross-domain}\\
-		\toprule\noalign{}
-		\begin{minipage}[b]{\linewidth}\raggedright
-			Base de treinamento
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Nº de bases de teste
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Desempenho no domínio de origem
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Média da acurácia balanceada nos domínios externos
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			\emph{Gap}
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Cobertura~
-		\end{minipage} \\
-		\midrule\noalign{}
-		\endhead
-		\bottomrule\noalign{}
-		\endlastfoot
-		Combinado & 2 & 0,911 & \textbf{0,798} & 0,113 & 0,516 \\
-		Kaggle & 4 & 0,887 & 0,771 & 0,116 & 0,568 \\
-		TrashBox & 4 & 0,939 & 0,743 & 0,196 & 0,640 \\
-		Roboflow & 4 & 0,997 & 0,499 & 0,497 & 0,647 \\
-	\end{longtable}
-	
-	O pior resultado ocorreu ao aplicar o modelo Roboflow no TrashBox: cobertura 0,839, BA restrita 0,339, Macro-F1 0,290 e acurácia de implantação 0,113. O modelo classificou incorretamente como medical 47,5\% das imagens plastic, 34,4\% de e-waste, 30,4\% de metal e 36,4\% de paper. Isso mostra que a rede passou a associar materiais não reconhecidos à classe medical.
-	
-	A cobertura também é essencial para interpretar os resultados externos. No Garbage12, ela foi de apenas 0,295, pois battery, clothes, shoes e trash são desconhecidas pelos modelos; assim, apesar de quase 90\% de acerto nas classes conhecidas, a acurácia de implantação ficou entre 0,257 e 0,264. No RealWaste, a cobertura foi 0,737 e a acurácia de implantação variou de 0,44 a 0,47.
-	
-	\subsection{Otimização de hiperparâmetros}\label{otimizauxe7uxe3o-de-hiperparuxe2metros}
-	
-	O retreinamento com a melhor configuração do Optuna ficou abaixo da configuração padrão: reduções de 0,0062 no Macro-F1, 0,0093 na acurácia balanceada e 0,0060 na acurácia do teste combinado (0,8979 contra 0,9041; melhor época 19 contra 12). A busca limitou cada tentativa a 12 épocas, enquanto o treino final chegou a 50, além de selecionar lote 16 e imagens de 256 pixels. Com apenas 20 tentativas para sete parâmetros, a busca foi limitada. Ainda assim, indicou que os hiperparâmetros padrão estavam bem ajustados e não eram o principal gargalo.
-	
-	\subsection{Comparação de arquiteturas}\label{comparauxe7uxe3o-de-arquiteturas}
-	
-	Retreinamos as três arquiteturas por até 30 épocas no conjunto combinado (Tabela~\ref{tab:architectures}). A EfficientNet-B0 liderou no teste, com Macro-F1 de 0,901, seguida por MobileNetV2 (0,894) e ResNet18 (0,875). A vantagem foi de 0,026 sobre a ResNet18 e 0,007 sobre a MobileNetV2. A diferença em relação ao treino de 50 épocas (0,904) é pequena e não altera a ordem.
-	
-	\begin{longtable}[]{@{}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1136}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0379}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1515}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.2045}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1591}}@{}}
-		\caption{Desempenho das três arquiteturas no teste do conjunto combinado (4.212 imagens, 30 épocas de treino).}\label{tab:architectures}\\
-		\toprule\noalign{}
-		\begin{minipage}[b]{\linewidth}\raggedright
-			Arquitetura
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Nº de parâmetros
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			GMACs
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Épocas
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Melhor
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Macro-F1 (validação)
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Macro-F1 (teste)
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Acurácia balanceada (teste)
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Acurácia (teste)~
-		\end{minipage} \\
-		\midrule\noalign{}
-		\endhead
-		\bottomrule\noalign{}
-		\endlastfoot
-		EfficientNet-B0 & 5,3 M & 0,39 & 17 & 12 & 0,925 & \textbf{0,901} & \textbf{0,921} & \textbf{0,893} \\
-		MobileNetV2 & 3,5 M & 0,30 & 23 & 18 & 0,917 & 0,894 & 0,911 & 0,884 \\
-		ResNet18 & 11,7 M & 1,81 & 28 & 23 & 0,907 & 0,875 & 0,897 & 0,867 \\
-	\end{longtable}
-	
-	No fim do \emph{warmup}, o Macro-F1 foi 0,725 na EfficientNet-B0, 0,733 na MobileNetV2 e 0,652 na ResNet18. Como apenas a camada final é treinada nessa etapa, o resultado indica que os filtros pré-treinados da ResNet18 separam pior as classes inicialmente, exigindo mais épocas para convergir (23, contra 12 e 18). A MobileNetV2 alcançou 99,2\% do Macro-F1 da B0 com dois terços dos parâmetros e três quartos das operações. Já a ResNet18 realizou 4,6 vezes mais operações que a B0 e obteve o pior resultado.
-	
-	As redes apresentaram dificuldades semelhantes por classe: paper teve o menor F1 (0,819, 0,803 e 0,787), enquanto plastic teve o menor \emph{recall} (0,802, 0,808 e 0,783). Entre 92 e 97 imagens de plástico foram confundidas com papel, reduzindo a precisão dessa classe (0,739, 0,739 e 0,713).
-	
-	\subsection{Generalização externa das três arquiteturas}\label{generalizauxe7uxe3o-externa-das-truxeas-arquiteturas}
-	
-	Avaliamos os três modelos no Garbage12 e no RealWaste, considerando as seis classes comuns. Por isso, os resultados diferem da Tabela~\ref{tab:cross-domain}, que utiliza quatro classes.
-	
-	
-	\begin{longtable}[]{@{}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0943}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1761}}
-			>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2138}}@{}}
-		\caption{Acurácia balanceada restrita nas seis classes comuns, nos dois conjuntos externos.}\label{tab:external}\\
-		\toprule\noalign{}
-		\begin{minipage}[b]{\linewidth}\raggedright
-			Arquitetura
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Acurácia balanceada restrita no Garbage12
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Acurácia balanceada restrita no RealWaste
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Média nos conjuntos externos
-		\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-			Acurácia de implantação média~
-		\end{minipage} \\
-		\midrule\noalign{}
-		\endhead
-		\bottomrule\noalign{}
-		\endlastfoot
-		EfficientNet-B0 & 0,897 & \textbf{0,640} & \textbf{0,769} & \textbf{0,367} \\
-		MobileNetV2 & \textbf{0,901} & 0,564 & 0,732 & 0,350 \\
-		ResNet18 & 0,864 & 0,601 & 0,732 & 0,354 \\
-	\end{longtable}
-	
-	No Garbage12, as redes ficaram próximas (0,864 a 0,901), com leve vantagem da MobileNetV2 sobre a B0 (0,901 contra 0,897). A cobertura de 0,295 explica a queda da acurácia de implantação: apenas 3.671 das 12.450 imagens pertencem a classes conhecidas. No RealWaste, a EfficientNet-B0 obteve o melhor resultado (0,640), seguida pela ResNet18 (0,601) e MobileNetV2 (0,564). Nesse conjunto, a cobertura foi 0,737 e a acurácia de implantação ficou em 0,471, 0,439 e 0,451, respectivamente.
-	
-	A EfficientNet-B0 manteve a melhor média externa (0,769 contra 0,732 das demais), embora todas tenham apresentado dificuldades com a mudança de cenário. Como diferenças de 0,001 entre MobileNetV2 e ResNet18 não são relevantes nesse tamanho de amostra, o custo computacional favorece a MobileNetV2 como alternativa leve à B0.
-	
-	\subsection{Explicabilidade, estudo de erros e implantação móvel }\label{explicabilidade-estudo-de-erros-e-implantauxe7uxe3o-muxf3vel}
-	
-	Após a curadoria, o Grad-CAM confirmou melhorias, mas também revelou falhas residuais. Na Figura~\ref{fig:grad_cam_relat_final}, dois acertos do modelo combinado (embalagem longa vida e plástico) apresentam ativação sobre os objetos. Em outro caso, uma tampa plástica na grama seca foi classificada corretamente, mas o destaque se deslocou para um fragmento claro próximo. Isso pode ocorrer porque o mapa \(7 \times 7\) tem baixa resolução, a classificação considera a imagem inteira e alguns objetos são pequenos diante do fundo. Detecção, segmentação ou recorte da região de interesse são caminhos para reduzir esse problema.
-	
-	\begin{figure}[htbp]
-		\centering
-		\IfFileExists{fig/grad_cam_relat_final.png}{\includegraphics[width=0.9\linewidth]{grad_cam_relat_final.png}}{\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering Inserir imagem: Grad-CAM após a curadoria}}}
-		\caption{Grad-CAM após a curadoria, no modelo combinado.}
-		\label{fig:grad_cam_relat_final}
-	\end{figure}
-	
-	Exportamos o modelo final para ONNX com três saídas: pontuações das oito classes, mapas de ativação de dimensão \(1280 \times 7 \times 7\) e pesos da camada final de dimensão \(8 \times 1280\). O aplicativo Android calcula o Grad-CAM localmente com ONNX Runtime Mobile, sem internet. O APK tem 62 MB, dos quais 16 MB correspondem ao modelo. A exportação foi validada contra o PyTorch nas 4.212 imagens de teste (concordância top-1 de 1,000000) e em 24 casos do aplicativo (diferença máxima de 0,0000), com diferença inferior a \(2 \times 10^{-3}\) no Grad-CAM. Também calibramos, apenas na validação, um limiar de confiança de 0,52, que cobre 94\% das imagens com 95,1\% de acurácia; abaixo dele, o aplicativo exibe um aviso de baixa confiança.
-	
-	\section{Conclusão e Trabalhos Futuros}\label{conclusuxe3o-e-trabalhos-futuros}
-	
-	O projeto partiu de dois problemas: fragmentação das bases e baixa interpretabilidade dos modelos. A integração com auxílio do CLIP e a deduplicação por hashes resultaram em 15.707 imagens em oito classes, sem vazamento entre divisões e com pipeline reprodutível no DVC. Na avaliação cruzada, o modelo combinado superou os modelos de base única (média 0,798, contra 0,771 do Kaggle, 0,743 do TrashBox e 0,499 do Roboflow). Entre arquiteturas, a EfficientNet-B0 obteve a melhor média externa (0,769 contra 0,732). O Grad-CAM revelou o viés de fundo inicial e confirmou melhorias após a curadoria. O modelo final também foi implantado em aplicativo Android com explicação visual local.
-	
-	A principal limitação é a cobertura: o modelo conhece apenas oito classes e não rejeita classes desconhecidas. Em bases externas, isso reduz a acurácia de implantação para 0,26--0,47, mesmo com cerca de 90\% de acerto nas classes conhecidas. Os testes externos também têm tamanho moderado, os treinos utilizaram uma única semente e não foram realizados testes estatísticos pareados; portanto, diferenças de 0,001 não indicam vantagem real. Ainda podem existir erros de rotulagem nas bases originais, e o Grad-CAM de \(7 \times 7\) tem baixa resolução e não comprova causalidade.
-	
-	Como trabalhos futuros, propomos substituir a classificação da imagem inteira por detecção ou segmentação, especialmente para objetos pequenos e múltiplos; adicionar rejeição ou uma classe ``desconhecida'' calibrada; ampliar os testes com múltiplas sementes, intervalos de confiança e testes pareados, como McNemar \cite{dietterich1998}, mantendo os conjuntos externos fora da seleção do modelo \cite{gulrajani2021}; e otimizar a execução móvel com quantização INT8 e medição de latência, aproveitando a leveza da MobileNetV2.
-	
-	\clearpage
-	\begin{thebibliography}{99}
-		
-		\bibitem{kaza2018}
-		Silpa Kaza, Lisa Yao, Perinaz Bhada-Tata, and Frank Van Woerden.
-		\textit{What a Waste 2.0: A Global Snapshot of Solid Waste Management to 2050}.
-		World Bank, 2018.
-		
-		\bibitem{fotovvatikhah2025}
-		F. Fotovvatikhah, I. Ahmedy, R. M. Noor, and M. U. Munir.
-		A systematic review of AI-based techniques for automated waste classification.
-		\textit{Sensors}, 25(10):3181, 2025.
-		\url{https://doi.org/10.3390/s25103181}
-		
-		\bibitem{bawankule2023}
-		R. Bawankule, V. Gaikwad, I. Kulkarni, S. Kulkarni, A. Jadhav, and N. Ranjan.
-		Visual detection of waste using YOLOv8.
-		In \textit{2023 International Conference on Sustainable Computing and Smart Systems (ICSCSS)}, pages 869--873, 2023.
-		\url{https://doi.org/10.1109/ICSCSS57650.2023.10169688}
-		
-		\bibitem{shourie2024}
-		P. Shourie, V. Anand, D. Upadhyay, S. Devliyal, and S. Gupta.
-		Smart waste management: VGG16-based classification system for organic and recyclable materials.
-		In \textit{2024 7th International Conference on Circuit Power and Computing Technologies (ICCPCT)}, volume 1, pages 1410--1414. IEEE, 2024.
-		
-		\bibitem{selvaraju2017}
-		Ramprasaath R. Selvaraju, Michael Cogswell, Abhishek Das, Ramakrishna Vedantam, Devi Parikh, and Dhruv Batra.
-		Grad-CAM: Visual explanations from deep networks via gradient-based localization.
-		In \textit{Proceedings of the IEEE International Conference on Computer Vision (ICCV)}, pages 618--626, 2017.
-		
-		\bibitem{tan2019}
-		Mingxing Tan and Quoc Le.
-		EfficientNet: Rethinking model scaling for convolutional neural networks.
-		In \textit{Proceedings of the 36th International Conference on Machine Learning (ICML)}, pages 6105--6114, 2019.
-		
-		\bibitem{sandler2018}
-		Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, and Liang-Chieh Chen.
-		MobileNetV2: Inverted residuals and linear bottlenecks.
-		In \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 4510--4520, 2018.
-		
-		\bibitem{he2016}
-		Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
-		Deep residual learning for image recognition.
-		In \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 770--778, 2016.
-		
-		\bibitem{akiba2019}
-		Takuya Akiba, Shotaro Sano, Toshihiko Yanase, Takeru Ohta, and Masanori Koyama.
-		Optuna: A next-generation hyperparameter optimization framework.
-		In \textit{Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery \& Data Mining}, pages 2623--2631, 2019.
-		
-		\bibitem{radford2021}
-		Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever.
-		Learning transferable visual models from natural language supervision.
-		In \textit{Proceedings of the 38th International Conference on Machine Learning (ICML)}, pages 8748--8763. PMLR, 2021.
-		
-		\bibitem{krawetz2013}
-		Neal Krawetz.
-		Kind of like that.
-		\textit{The Hacker Factor Blog}, 21 January 2013.
-		\url{https://www.hackerfactor.com/blog/index.php?/archives/529-Kind-of-Like-That.html}
-		
-		\bibitem{zauner2010}
-		Christoph Zauner.
-		\textit{Implementation and Benchmarking of Perceptual Image Hash Functions}.
-		Master's thesis, Upper Austria University of Applied Sciences, Hagenberg Campus, 2010.
-		\url{https://www.phash.org/docs/pubs/thesis_zauner.pdf}
-		
-		\bibitem{howardruder2018}
-		Jeremy Howard and Sebastian Ruder.
-		Universal language model fine-tuning for text classification.
-		In \textit{Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics}, pages 328--339, 2018.
-		
-		\bibitem{babe2025}
-		A. Babé, R. Cuingnet, M. Scuturici, and S. Miguet.
-		Generalization abilities of foundation models in waste classification.
-		\textit{Waste Management}, 198:187--197, 2025.
-		\url{https://doi.org/10.1016/j.wasman.2025.02.032}
-		
-		\bibitem{single2023}
-		S. Single, S. Iranmanesh, and R. Raad.
-		RealWaste: A novel real-life data set for landfill waste classification using deep learning.
-		\textit{Information}, 14(12):633, 2023.
-		\url{https://doi.org/10.3390/info14120633}
-		
-		\bibitem{kumsetty2022}
-		N. Kumsetty, A. Bhat Nekkare, S. S., et al.
-		TrashBox: Trash detection and classification using quantum transfer learning.
-		In \textit{FRUCT 2022}, 2022.
-		\url{https://doi.org/10.23919/FRUCT54823.2022.9770922}
-		
-		\bibitem{thung2016}
-		G. Thung and M. Yang.
-		Classification of trash for recyclability status.
-		Technical report, Stanford University CS229, 2016.
-		
-		\bibitem{geirhos2020}
-		Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, and Felix A. Wichmann.
-		Shortcut learning in deep neural networks.
-		\textit{Nature Machine Intelligence}, 2(11):665--673, 2020.
-		
-		\bibitem{azzahra2026}
-		N. Azzahra, A. Hermawan, Junaedi, and K. Y. Edy.
-		Impact of dataset background on deep learning-based waste classification.
-		\textit{Jurnal RESTI}, 10(3):580--589, 2026.
-		\url{https://doi.org/10.29207/resti.v10i3.6965}
-		
-		\bibitem{ijaz2026}
-		M. Ijaz, S. U. R. Khan, A. U. Rehman, T. Asif, S. Vollmer, A. Dengel, and M. N. Asim.
-		GlobalWasteData: A large-scale, integrated dataset for robust waste classification and environmental monitoring.
-		arXiv:2602.07463, 2026.
-		\url{https://arxiv.org/abs/2602.07463}
-		
-		\bibitem{dietterich1998}
-		Thomas G. Dietterich.
-		Approximate statistical tests for comparing supervised classification learning algorithms.
-		\textit{Neural Computation}, 10(7):1895--1923, 1998.
-		
-		\bibitem{gulrajani2021}
-		Ishaan Gulrajani and David Lopez-Paz.
-		In search of lost domain generalization.
-		In \textit{International Conference on Learning Representations (ICLR)}, 2021.
-		
-		\bibitem{kaggle_garbage}
-		Arshnoor7389.
-		Garbage classification dataset.
-		Kaggle. \url{https://www.kaggle.com/datasets/arshnoor7389/garbage-classification-dataset}
-		
-		\bibitem{kaggle_garbage12}
-		Mostafa Abla.
-		Garbage classification (12 classes).
-		Kaggle. \url{https://www.kaggle.com/datasets/mostafaabla/garbage-classification}
-		
-		\bibitem{roboflow_waste}
-		Thesis Project SACR3.
-		Classification model for waste materials in residential areas.
-		Roboflow Universe. \url{https://universe.roboflow.com/thesis-project-sacr3/classification-model-for-waste-materials-in-residential-areas/dataset/4}
-		
-	\end{thebibliography}
-	
+\]
+
+\subsection{Trabalhos relacionados}\label{trabalhos-relacionados}
+
+A comparação entre estudos é difícil devido às diferenças entre bases, classes e métricas. Babé \emph{et al.} \cite{babe2025}  testaram uma abordagem parecida com a nossa, treinando em uma de cinco bases e avaliaram nas demais, observando que técnicas de \emph{data augumentation} simples não foram suficientes para melhorar a generalização. Single \emph{et al.} \cite{single2023} demonstraram o impacto da mudança de cenário no RealWaste: a acurácia modelos treinados em imagens de estúdio caiu para cerca de 50\% em ambiente real, enquanto o treinamento com fotos reais atingiu 89,19\% de acurácia. O TrashBox \cite{kumsetty2022}, por sua vez, explora resíduos em cenários mais bagunçados e com vários elementos no fundo.
+
+Geirhos \emph{et al.} \cite{geirhos2020} descrevem essas falhas como aprendizado de atalhos: a rede aprende pistas do conjunto de treino, como texturas de fundo e enquadramento, que não se mantêm em outras bases. No contexto de resíduos, Azzahra \emph{et al.} \cite{azzahra2026} observaram que remover o fundo piorou a acurácia de um classificador de seis classes, indicando que o contexto visual também pode ser relevante. Iniciativas como o GlobalWasteData \cite{ijaz2026} já integram cerca de vinte bases, totalizando 89.807 imagens em 14 categorias.
+
+Nosso diferencial está no método proposto: nossa integração entre fontes agrupa imagens duplicadas em \emph{clusters} e garante o isolamento entre esses clusters, impedindo que imagens de uma fonte de teste apareçam no treino de outra. Além disso, utilizamos Grad-CAM para auditar vieses de fundo e orientar a tomada de decisão sobre a reconstrução dos dados.
+
+\section{Pipeline e Métodos Propostos}\label{pipeline-e-muxe9todos-propostos}
+
+O \emph{pipeline} proposto possui três etapas: integração e limpeza evitando vazamento, treinamento com avaliação cruzada (entre diferentes fontes) e explicabilidade. O fluxo foi organizado em estágios no DVC (indexação e clusterização de imagens duplicadas, divisão treino/validação/teste estratificada por classe e por fonte, criação de um dataset combinado, verificação de isolamento entre datasets). O registro global determina a divisão de cada cluster de imagens duplicadas, mantendo a mesma separação nas versões por fonte e no conjunto combinado.
+
+\subsection{Padronização de rótulos e curadoria semântica}\label{harmonizauxe7uxe3o-de-ruxf3tulos-e-curadoria-semuxe2ntica}
+
+As quatro bases escolhidas usavam nomes diferentes para o mesmo material e, às vezes, o mesmo nome para materiais diferentes. Primeiro, unificamos os sinônimos (tin\_can foi mapeado para metal; bottle e soft\_plastic para plastic), removemos classes heterogêneas ou sem padrão e isolamos materiais que apareciam diluídos em outras classes.
+
+A inspeção manual identificou dois problemas: no TrashBox, 409 bitucas de cigarro estavam rotuladas como plastic; e embalagens longa vida (UHT) apareciam como tetra\_pack no Roboflow, mas como paper ou cardboard nas demais bases. Como distinguir papel, papelão e embalagens longa vida é importante para a tarefa, esses rótulos precisavam ser corrigidos.
+
+Para isso, utilizamos o CLIP \cite{radford2021} (ViT-B/32, em modo zero-shot), que compara imagens e descrições textuais sem treinamento de um novo classificador. Definimos \emph{prompts} por classe, calculamos a média dos vetores de texto normalizados e a similaridade de cosseno com cada imagem, seguida de \emph{softmax}. Após inspeção manual dos casos duvidosos, adotamos limiares de 0,990 para embalagens longa vida (132 imagens revisadas, principalmente caixas de papelão) e 0,389 para bitucas, usando plastic como classe de contraste. O processo criou a classe tetra\_pack em todas as bases, com 1.317 imagens no combinado (923 treino, 197 validação e 197 teste), e isolou as 409 bitucas em cigarette\_butt, fora do conjunto combinado. A revisão manual foi necessária nos casos incertos.
+
+\subsection{Deduplicação e divisão global}\label{deduplicauxe7uxe3o-e-divisuxe3o-global}
+
+A mesma foto podia aparecer em bases diferentes, com outro nome, redimensionada ou recomprimida. Para impedir que imagens iguais fossem separadas entre treino e teste, indexamos o acervo com três assinaturas: MD5, para arquivos idênticos; dHash \cite{krawetz2013}, baseado nas diferenças de brilho entre pixels vizinhos; e pHash \cite{zauner2010}, baseado nas frequências da imagem. Consideramos equivalentes hashes com distância de Hamming de até 1. Imagens com o mesmo MD5 ou com dHash e pHash dentro desse limite foram reunidas em clusters identificados pelo menor MD5.
+
+A divisão global 70/15/15 (treino, validação e teste) foi feita por cluster, preservando as proporções das classes e da base principal de cada cluster. Clusters com rótulos conflitantes foram excluídos integralmente (31 clusters, 83 imagens). Ao todo, indexamos 35.603 imagens em 32.482 cluster, dos quais 3.121 correspondiam a cópias ou variações. Após as exclusões, restaram 32.451 clusters e 35.520 imagens: 22.717 clusters de treino, 4.867 de validação e 4.867 de teste. O DVC registrou as divisões e versões dos dados, e um script verifica automaticamente possíveis vazamentos entre os conjuntos.
+
+\subsection{Treinamento, balanceamento e otimização}\label{treinamento-balanceamento-e-otimizauxe7uxe3o}
+
+O treinamento utilizou imagens de entrada 224 \(\times\) 224, lote 256, AdamW (taxas de \(3 \times 10^{-4}\) no \emph{backbone} e \(1 \times 10^{-3}\) na camada final), \emph{weight decay} de \(10^{-4}\), corte de gradiente em 5,0, \emph{label smoothing} de 0,1, precisão mista e semente 42. Cada modelo treinou por até 30 épocas, com três de \emph{warmup}, e \emph{early stopping} após cinco épocas sem melhora no Macro-F1 de validação.
+
+No treino, aplicamos como técnicas de \emph{data augumentation} recorte aleatório (escala 0,6--1,0), espelhamento horizontal, rotação de até \(15^\circ\), variação de cor, escala de cinza (0,05) e \emph{random erasing} (0,2). Na avaliação, usamos redimensionamento para 255 pixels, recorte central de 224 e normalização ImageNet. O desbalanceamento foi tratado no treino com WeightedRandomSampler, que aumenta a amostragem de classes minoritária proporcionalmente ao parâmetro \alpha. Utilizamos \(\alpha=0\) no combinado (razão de desbalanceamento 2,31), 0,5 no TrashBox (5,9) e 0,75 no Kaggle (15,9).
+
+Para avaliar os hiperparâmetros, utilizamos Optuna \cite{akiba2019}, com amostrador TPE e podador \emph{MedianPruner}. Foram 20 tentativas de até 12 épocas, avaliadas pelo Macro-F1 de validação. A melhor configuração (tentativa 13) utilizou taxas de aprendizado de \(2,21 \times 10^{-4}\) no \emph{backbone} e \(4,92 \times 10^{-4}\) na saída, \emph{weight decay} de \(6,66 \times 10^{-6}\), \emph{label smoothing} de 0,197, \(\alpha=0,809\), \emph{batch size} 16 e imagens de 256 pixels. A busca, inicialmente planejada para \emph{log loss}, passou a utilizar Macro-F1 por ser a métrica principal e mais adequada ao desbalanceamento.
+
+\subsection{Explicabilidade e implantação}\label{explicabilidade-e-implantauxe7uxe3o}
+
+Aplicamos Grad-CAM à EfficientNet-B0 para guiar nossas decisões desde as etapas iniciais, utilizando os mapas da última camada convolucional: 1.280 mapas de dimensão \(7 \times 7\). A análise auxiliou na investigação de erros e no acompanhamento das regiões que influenciavam as predições.
+
+Para disponibilizar a funcionalidade em dispositivos móveis, exportamos o modelo final para ONNX, incluindo saídas para os mapas de ativação e pesos da camada de classificação. O aplicativo Android, realiza inferência local, sem internet, com ONNX Runtime Mobile. Ele exibe as três classes mais prováveis e sobrepõe à imagem o mapa de calor do Grad-CAM.
+
+\section{Metodologia}\label{metodologia}
+
+\subsection{Conjuntos de dados}\label{conjuntos-de-dados}
+
+A Tabela~\ref{tab:datasets} resume as quatro bases após a curadoria. As versões por fonte totalizam 35.520 imagens, mas o conjunto combinado não corresponde à soma bruta, pois imagens equivalentes podem aparecer em mais de uma base. O TrashNet \cite{thung2016}, com poucas amostras e muitas imagens semelhantes às demais fontes, foi utilizado apenas para integração no conjunto de dados combinado. Os demais conjuntos foram utilizados também para treinamento de modelos. O Roboflow \cite{roboflow_waste}, base de Bawankule \emph{et al.} \cite{bawankule2023}, foi convertido de anotações YOLO para pastas de classificação. Após remover imagens corrompidas, sem anotações ou com múltiplos objetos rotulados, e padronizar os nomes, restaram 9.307 imagens em nove classes.
+
+\begin{longtable}[]{@{}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2262}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1071}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1190}}@{}}
+	\caption{Quantidade de imagens por base de dados e divisão experimental após a curadoria.}\label{tab:datasets}                                                                                                                                       \\
+	\toprule\noalign{}
+	\begin{minipage}[b]{\linewidth}\raggedright
+		Base de dados
+	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                 Número de classes
+	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                  Número de imagens
+	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                   Treinamento~
+	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                    Validação
+	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                     Teste~
+	                                                                                     \end{minipage}                                                                                                                      \\
+	\midrule\noalign{}
+	\endhead
+	\bottomrule\noalign{}
+	\endlastfoot
+	TrashNet \cite{thung2016}                   & 6                                           & 2.356                                       & 1.680                                       & 322                                         & 354            \\
+	Kaggle Garbage \cite{kaggle_garbage}        & 6                                           & 9.854                                       & 6.899                                       & 1.478                                       & 1.477          \\
+	TrashBox \cite{kumsetty2022}                & 9                                           & 14.003                                      & 9.806                                       & 2.098                                       & 2.099          \\
+	Roboflow Waste \cite{roboflow_waste}        & 9                                           & 9.307                                       & 6.513                                       & 1.402                                       & 1.392          \\
+	Total das projeções                         & --                                          & 35.520                                      & 24.898                                      & 5.300                                       & 5.322          \\
+	\textbf{Combinado}                          & \textbf{8}                                  & \textbf{15.707}                             & \textbf{9.509}                              & \textbf{1.986}                              & \textbf{4.212} \\
+\end{longtable}
+
+No conjunto combinado, o treino foi balanceado tomando a mesma quantidade de imagens por fonte em cada classe (limitado pela fonte com menos fotos), o que reduziu a	diferença entre a maior e a menor classe para uma razão de 2,31. O conjunto de teste, por outro lado, junta todos os grupos de teste sem balanceamento artificial: são 4.212 imagens	(1.235 de plastic, 434 de cardboard, 486 de glass, 437 de medical, 664 de metal, 319 de organic, 440 de paper e 197 de tetra\_pack), refletindo a distribuição real dos dados.
+
+\subsection{Conjuntos externos e modelos comparados}\label{conjuntos-externos-e-modelos-comparados}
+
+Separamos dois conjuntos exclusivamente para teste final. O Garbage12 \cite{kaggle_garbage12}, com dez classes, ficou com 12.450 imagens após a remoção de 3.024 fotos (3.011 grupos) idênticas ou similares ao acervo, sendo 2.543 presentes no treino ou validação. O RealWaste \cite{single2023} contém 4.752 imagens em nove classes, capturadas em aterro real, sem sobreposição com nossas bases. O processo de hashes e o verificador independente confirmaram ausência de vazamento. Como as classes não coincidem integralmente (Garbage12 inclui battery, clothes, shoes e trash; RealWaste inclui misc\_trash, textile\_trash e vegetation), as métricas consideram as apenas classes em comum.
+
+Comparamos três arquiteturas pré-treinadas na ImageNet-1k: \textbf{EfficientNet-B0} \cite{tan2019}, modelo principal, com 5,3 milhões de parâmetros e 0,39 \emph{Giga Multiply-Accumulate operations} (GMACs), métrica de complexidade computacional para comparação de modelos de \emph{deep learning}; \textbf{MobileNetV2} \cite{sandler2018}, alternativa leve, com 3,5 milhões de parâmetros e 0,30 GMACs, cuja camada linear de 1.280 entradas permite o cálculo direto do Grad-CAM; e \textbf{ResNet18} \cite{he2016}, usada como \emph{baseline}, com 11,7 milhões de parâmetros e 1,81 GMACs. O MobileNetV3, previsto inicialmente, foi descartado porque sua projeção de 960 para 1.280 canais, seguida de Hardswish, impediria o cálculo direto do Grad-CAM sem \emph{autograd} no celular.
+
+\subsection{Medidas de avaliação}\label{medidas-de-avaliauxe7uxe3o}
+
+A acurácia mede a proporção geral de acertos; o F1 equilibra precisão e \emph{recall} por classe; e o Macro-F1 é a média do F1 por classe. Adotamos o Macro-F1 como métrica principal devido ao desbalanceamento, acompanhado da acurácia balanceada (média do \emph{recall} por classe, também adequado para cenários desbalanceados). O custo computacional é avaliado por parâmetros e operações (GMACs).
+
+Na avaliação entre fontes, o modelo pode encontrar classes desconhecidas. Seja \(S=C_m\cap C_t\) o conjunto de classes em comum entre modelo e alvo, e \(E\) o conjunto de imagens do alvo pertencentes a classes conhecidas pelo modelo. Utilizamos:
+
+\begin{itemize}
+	\tightlist
+	\item \textbf{Acurácia balanceada restrita (BArestrita):} avalia apenas as classes em comum:
+	      \[
+		      \mathrm{BA}_{\mathrm{restrita}} =
+		      \frac{1}{|S|}\sum_{c\in S}\frac{1}{n_c}
+		      \sum_{q:y_q=c}
+		      \mathbb{1}\left[
+			      \arg\max_{k\in S}f_k(x_q)=c
+			      \right].
+	      \]
+	\item \textbf{Cobertura (cob):} fração de imagens do alvo que o modelo consegue nomear, \(\mathrm{cob}=|E|/n\).
+	\item \textbf{Acurácia de implantação (Accimpl):} utiliza a saída completa e conta classes desconhecidas como erros:
+	      \[
+		      \mathrm{Acc}_{\mathrm{impl}} =
+		      \frac{1}{n}\sum_{q=1}^{n}
+		      \mathbb{1}\left[
+			      \arg\max_{k\in C_m}f_k(x_q)=y_q
+			      \right]
+		      =\mathrm{Acc}_{\mathrm{elegível}}\times\mathrm{cob}.
+	      \]
+\end{itemize}
+
+Para comparar os modelos em condições equivalentes, também calculamos a acurácia balanceada em subconjuntos fixos: quatro classes que os datasets possuíam em comum (cardboard, metal, paper e plastic) na avaliação interna, que comparou modelos treinados com diferentes conjuntos de dados com testes de imagens de outras fontes. A avaliação entre fontes externa comparou modelos treinados com diferentes arquiteturas, mas o mesmo conjunto de dados (o combinado) em seis classes (cardboard, glass, metal, organic, paper e plastic), por serem o vocabulário comum entre as classes do conjunto combinado e dos conjuntos externos.
+
+\subsection{Protocolo experimental}\label{protocolo-experimental}
+
+Na avaliação cruzada interna, treinamos quatro EfficientNet-B0 por 50 épocas, um por base (Kaggle com \(\alpha=0,75\), TrashBox com \(\alpha=0,5\), Roboflow e Combinado com \(\alpha=0\)). Cada modelo foi testado na própria base e em outros cinco alvos, totalizando 24 pares modelo \(\times\) alvo. Como o \emph{dataset} combinado é a junção dos outros conjuntos de dados, pares envolvendo o combinado são desdobramentos do próprio teste combinado e foram excluídos do \emph{ranking} de generalização. O verificador confirmou ausência de grupos em mais de uma divisão, e as métricas coincidiram com as registradas no treino.
+
+Os limites de épocas variaram conforme o experimento: até 50 na avaliação cruzada e 30 na comparação entre arquiteturas, mantendo as demais configurações equivalentes. A decisão foi tomada após observamos que o treinamento acionou o \emph{early stopping} consistentemente antes da trigésima época. Os experimentos foram executados no Google Colab, com GPU NVIDIA L4, e registrados no MLflow, incluindo hiperparâmetros, métricas, artefatos e versões dos dados.
+
+\section{Resultados e Discussão}\label{resultados-e-discussuxe3o}
+
+\subsection{O problema da generalização}\label{o-problema-da-generalizauxe7uxe3o}
+
+O primeiro modelo foi treinado apenas no \emph{dataset} Roboflow (9.457 imagens em 12 classes, divisão 70/15/15). Atingiu 99,5\% de acurácia no teste da própria base (99\% em 50 épocas), mas caiu para 75\% no TrashBox e 1,5\% no TrashNet (seis acertos em 403 imagens de papelão). A queda indicou que o modelo aprendia características específicas das imagens e não dos resíduos.
+
+A Figura~\ref{fig:gradcam-antes} ilustra o problema: uma luva foi classificada corretamente, mas o Grad-CAM destacou o fundo cinza, longe do objeto. O modelo acertou utilizando um atalho visual, conforme descrito por Geirhos \emph{et al.} \cite{geirhos2020}. Isso motivou a reconstrução dos dados e a adoção de uma regra: não confiar apenas na acurácia sem verificar as regiões observadas pela rede.
+
+\begin{figure}[htbp]
+	\centering
+	\IfFileExists{fig/gradcam_antes.png}{\includegraphics[width=0.72\linewidth]{gradcam_antes.png}}{\fbox{\parbox[c][4cm][c]{0.72\linewidth}{\centering Inserir imagem: Grad-CAM antes da curadoria}}}
+	\caption{Grad-CAM de uma luva antes da curadoria. A predição está correta, mas a ativação se concentra no fundo cinza.}
+	\label{fig:gradcam-antes}
+\end{figure}
+
+\subsection{Integração e desempenho no domínio de treino}\label{integrauxe7uxe3o-e-desempenho-no-domuxednio-de-treino}
+
+
+Nos treinos de 50 épocas, os modelos de base única tiveram bons resultados nos próprios testes: TrashBox, 0,923 de acurácia (Macro-F1 0,924; acurácia balanceada 0,926); Kaggle, 0,907 (0,898; 0,902); e Roboflow, 0,998 (0,998; 0,998). O resultado próximo de 100\% no Roboflow, em 1.392 imagens, sugere uma possível presença de atalhos visuais. O modelo combinado teve acurácia de 0,896, Macro-F1 de 0,904 e acurácia balanceada de 0,924, resultado coerente com seu teste de múltiplas fontes. Os erros mais comuns foram plastic/paper (93 imagens), plastic/glass (52) e plastic/metal (42), padrão observado também nas outras arquiteturas.
+
+\subsection{Avaliação cruzada entre domínios}\label{avaliauxe7uxe3o-cruzada-entre-domuxednios}
+
+A Tabela~\ref{tab:cross-domain} compara as bases nas quatro classes comuns. O modelo combinado obteve a maior média externa (0,798), seguido por Kaggle (0,771), TrashBox (0,743) e Roboflow (0,499). Os respectivos \emph{gaps} entre domínio de origem e domínios externos foram 0,113, 0,116, 0,196 e 0,497. O combinado possui apenas dois testes externos independentes (Garbage12 e RealWaste), pois os testes internos já integram seu conjunto. Incluir esses testes elevaria artificialmente sua média para 0,872, contra 0,751 do TrashBox, 0,733 do Kaggle e 0,506 do Roboflow; por isso, foram excluídos do \emph{ranking}.
+
+\begin{longtable}[]{@{}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1367}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1439}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2230}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.3597}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0360}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1007}}@{}}
+	\caption{Comparação entre domínios no subconjunto comum de quatro classes.}\label{tab:cross-domain}                                                                                                                                                \\
+	\toprule\noalign{}
+	\begin{minipage}[b]{\linewidth}\raggedright
+		Base de treinamento
+	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                 Nº de bases de teste
+	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                  Desempenho no domínio de origem
+	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                   Média da acurácia balanceada nos domínios externos
+	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                    \emph{Gap}
+	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                     Cobertura~
+	                                                                                     \end{minipage}                                                                                                                    \\
+	\midrule\noalign{}
+	\endhead
+	\bottomrule\noalign{}
+	\endlastfoot
+	Combinado                                   & 2                                           & 0,911                                       & \textbf{0,798}                                     & 0,113                                       & 0,516 \\
+	Kaggle                                      & 4                                           & 0,887                                       & 0,771                                              & 0,116                                       & 0,568 \\
+	TrashBox                                    & 4                                           & 0,939                                       & 0,743                                              & 0,196                                       & 0,640 \\
+	Roboflow                                    & 4                                           & 0,997                                       & 0,499                                              & 0,497                                       & 0,647 \\
+\end{longtable}
+
+
+\subsection{Otimização de hiperparâmetros}\label{otimizauxe7uxe3o-de-hiperparuxe2metros}
+
+O retreinamento com a melhor configuração do Optuna ficou abaixo da configuração padrão: reduções de 0,0062 no Macro-F1, 0,0093 na acurácia balanceada e 0,0060 na acurácia do teste combinado (0,8979 contra 0,9041; melhor época 19 contra 12). A busca implementou 20 tentativas, limitando cada tentativa a 12 épocas, enquanto o treino final chegou a 50. Com apenas 20 tentativas para sete parâmetros, a busca pode ter sido limitada. Ainda assim, indicou que os hiperparâmetros padrão estavam bem ajustados e não eram o principal gargalo.
+
+\subsection{Comparação de arquiteturas}\label{comparauxe7uxe3o-de-arquiteturas}
+
+Retreinamos as três arquiteturas por até 30 épocas no conjunto combinado (Tabela~\ref{tab:architectures}). A EfficientNet-B0 liderou no teste, com Macro-F1 de 0,901, seguida por MobileNetV2 (0,894) e ResNet18 (0,875). A vantagem foi de 0,026 sobre a ResNet18 e 0,007 sobre a MobileNetV2. A diferença em relação ao treino de 50 épocas (0,904) é pequena e não altera a ordem.
+
+\begin{longtable}[]{@{}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1136}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0379}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1515}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.2045}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1591}}@{}}
+	\caption{Desempenho das três arquiteturas no teste do conjunto combinado (4.212 imagens, 30 épocas de treino).}\label{tab:architectures}                                                                                                                                                                                                                                                       \\
+	\toprule\noalign{}
+	\begin{minipage}[b]{\linewidth}\raggedright
+		Arquitetura
+	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                 Nº de parâmetros
+	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                  GMACs
+	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                   Épocas
+	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                    Melhor
+	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                     Macro-F1 (validação)
+	                                                                                     \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                                      Macro-F1 (teste)
+	                                                                                                      \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                                                       Acurácia balanceada (teste)
+	                                                                                                                       \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                                                                                        Acurácia (teste)~
+	                                                                                                                                        \end{minipage}                                                                                                                                                                                                             \\
+	\midrule\noalign{}
+	\endhead
+	\bottomrule\noalign{}
+	\endlastfoot
+	EfficientNet-B0                             & 5,3 M                                       & 0,39                                        & 17                                          & 12                                          & 0,925                                       & \textbf{0,901}                              & \textbf{0,921}                              & \textbf{0,893} \\
+	MobileNetV2                                 & 3,5 M                                       & 0,30                                        & 23                                          & 18                                          & 0,917                                       & 0,894                                       & 0,911                                       & 0,884          \\
+	ResNet18                                    & 11,7 M                                      & 1,81                                        & 28                                          & 23                                          & 0,907                                       & 0,875                                       & 0,897                                       & 0,867          \\
+\end{longtable}
+
+No fim do \emph{warmup}, o Macro-F1 foi 0,725 na EfficientNet-B0, 0,733 na MobileNetV2 e 0,652 na ResNet18. Como apenas a camada final é treinada nessa etapa, o resultado indica que os filtros pré-treinados da ResNet18 separam pior as classes inicialmente, exigindo mais épocas para convergir (23, contra 12 e 18). A MobileNetV2 alcançou 99,2\% do Macro-F1 da B0 com dois terços dos parâmetros e três quartos das operações. Já a ResNet18 realizou 4,6 vezes mais operações que a B0 e obteve o pior resultado. A diferença de macro-F1 entre a MobileNetV2 e a EfficientNet-B0 não foi grande o suficiente para, com apenas uma semente e sem testes estatísticos, ser considerada significativa.
+
+As redes apresentaram dificuldades semelhantes por classe: paper teve o menor F1 (0,819, 0,803 e 0,787), enquanto plastic teve o menor \emph{recall} (0,802, 0,808 e 0,783). Entre 92 e 97 imagens de plástico foram confundidas com papel, reduzindo a precisão dessa classe (0,739, 0,739 e 0,713).
+
+\subsection{Generalização externa das três arquiteturas}\label{generalizauxe7uxe3o-externa-das-truxeas-arquiteturas}
+
+Avaliamos os três modelos treinados com o \emph{dataset} combinado no Garbage12 e no RealWaste, considerando as seis classes comuns. Por isso, os resultados diferem da Tabela~\ref{tab:cross-domain}, que utiliza quatro classes comuns entre os conjuntos de dados iniciais.
+
+
+\begin{longtable}[]{@{}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0943}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1761}}
+	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2138}}@{}}
+	\caption{Acurácia balanceada restrita nas seis classes comuns, nos dois conjuntos externos.}\label{tab:external}                                                                                       \\
+	\toprule\noalign{}
+	\begin{minipage}[b]{\linewidth}\raggedright
+		Arquitetura
+	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                 Acurácia balanceada restrita no Garbage12
+	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                  Acurácia balanceada restrita no RealWaste
+	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                   Média nos conjuntos externos
+	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
+		                                                                    Acurácia de implantação média~
+	                                                                    \end{minipage}                                                                                         \\
+	\midrule\noalign{}
+	\endhead
+	\bottomrule\noalign{}
+	\endlastfoot
+	EfficientNet-B0                             & 0,897                                       & \textbf{0,640}                              & \textbf{0,769}                              & \textbf{0,367} \\
+	MobileNetV2                                 & \textbf{0,901}                              & 0,564                                       & 0,732                                       & 0,350          \\
+	ResNet18                                    & 0,864                                       & 0,601                                       & 0,732                                       & 0,354          \\
+\end{longtable}
+
+No Garbage12, as redes ficaram próximas em acurária balanceada restrita (0,864 a 0,901), com leve vantagem da MobileNetV2 sobre a B0 (0,901 contra 0,897). A cobertura de 0,295 explica a queda da acurácia de implantação: apenas 3.671 das 12.450 imagens pertencem a classes conhecidas. No RealWaste, a EfficientNet-B0 obteve o melhor resultado (0,640), seguida pela ResNet18 (0,601) e MobileNetV2 (0,564).
+
+A EfficientNet-B0 manteve a melhor média externa (0,769 contra 0,732 das demais), embora todas tenham apresentado dificuldades com a mudança de cenário. Como diferenças de 0,001 entre MobileNetV2 e ResNet18 não são relevantes nesse tamanho de amostra, o custo computacional favorece a MobileNetV2 como alternativa leve à B0.
+
+\subsection{Explicabilidade, estudo de erros e implantação móvel }\label{explicabilidade-estudo-de-erros-e-implantauxe7uxe3o-muxf3vel}
+
+Após a integração de diferentes conjuntos de dados, o Grad-CAM confirmou melhorias, mas também revelou falhas residuais. Na Figura~\ref{fig:grad_cam_relat_final}, dois acertos do modelo combinado (embalagem longa vida e plástico) apresentam ativação sobre os objetos. Em outro caso, uma tampa plástica na grama seca foi classificada corretamente, mas o destaque se deslocou para um fragmento claro próximo, que pode ser uma sacola. Isso pode ocorrer porque o mapa \(7 \times 7\) tem baixa resolução, a classificação considera a imagem inteira e a imagem pode conter mais de um objeto. Detecção, segmentação ou recorte da região de interesse são caminhos para reduzir esse problema.
+
+\begin{figure}[htbp]
+	\centering
+	\IfFileExists{fig/grad_cam_relat_final.png}{\includegraphics[width=0.9\linewidth]{grad_cam_relat_final.png}}{\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering Inserir imagem: Grad-CAM após a curadoria}}}
+	\caption{Grad-CAM após a curadoria, no modelo combinado.}
+	\label{fig:grad_cam_relat_final}
+\end{figure}
+
+Exportamos o modelo final treinado com a EfficientNet-B0 para ONNX com três saídas: pontuações das oito classes, mapas de ativação de dimensão \(1280 \times 7 \times 7\) e pesos da camada final de dimensão \(8 \times 1280\). O aplicativo Android calcula o Grad-CAM localmente com ONNX Runtime Mobile, sem internet. O APK tem 62 MB, dos quais 16 MB correspondem ao modelo. A exportação foi validada contra o PyTorch nas 4.212 imagens de teste (concordância top-1 de 1,000000) e em 24 casos do aplicativo (diferença máxima de 0,0000), com diferença inferior a \(2 \times 10^{-3}\) no Grad-CAM. Também calibramos, apenas na validação, um limiar de confiança de 0,52, que cobre 94\% das imagens com 95,1\% de acurácia; abaixo dele, o aplicativo exibe um aviso de baixa confiança.
+
+\section{Conclusão e Trabalhos Futuros}\label{conclusuxe3o-e-trabalhos-futuros}
+
+O projeto partiu de dois problemas: fragmentação das bases e baixa interpretabilidade dos modelos. A integração com auxílio do CLIP e a deduplicação por hashes resultaram em 15.707 imagens em oito classes, sem vazamento entre divisões e com pipeline reprodutível no DVC. Na avaliação entre fontes, o modelo combinado superou os modelos de base única em acurácia média balanceada (média 0,798, contra 0,771 do Kaggle, 0,743 do TrashBox e 0,499 do Roboflow). Entre arquiteturas, a EfficientNet-B0 obteve a melhor acurácia balanceada média externa (0,769 contra 0,732). O Grad-CAM revelou o viés de fundo inicial e confirmou melhorias após a curadoria. O modelo final também foi implantado em aplicativo Android com explicação visual local.
+
+A principal limitação é a cobertura: o modelo conhece apenas oito classes e não rejeita classes desconhecidas. O conjunto Garbage12, por exemplo, tinha 12 classes, evidenciando a limitação do conjunto integrado construído. Os testes externos também têm tamanho moderado, os treinos utilizaram uma única semente e não foram realizados testes estatísticos pareados; portanto, diferenças de 0,001 não indicam vantagem real. Apesar de termos realizado inspeção visual de imagens aleatórias de todas as classes e conjuntos de dados existentes, ainda podem existir erros de rotulagem nas bases originais, e o Grad-CAM de \(7 \times 7\) tem baixa resolução e não comprova causalidade.
+
+Como trabalhos futuros, propomos substituir a classificação da imagem inteira por detecção ou segmentação, especialmente para objetos pequenos e múltiplos; adicionar rejeição ou uma classe ``desconhecida'' calibrada; ampliar os testes com múltiplas sementes, intervalos de confiança e testes pareados, como McNemar \cite{dietterich1998}, mantendo os conjuntos externos fora da seleção do modelo \cite{gulrajani2021}; e automatizar a integração com novos conjuntos de dados, com um pipeline automático de classificação e pré-processamento.
+
+\clearpage
+\begin{thebibliography}{99}
+
+	\bibitem{kaza2018}
+	Silpa Kaza, Lisa Yao, Perinaz Bhada-Tata, and Frank Van Woerden.
+	\textit{What a Waste 2.0: A Global Snapshot of Solid Waste Management to 2050}.
+	World Bank, 2018.
+
+	\bibitem{fotovvatikhah2025}
+	F. Fotovvatikhah, I. Ahmedy, R. M. Noor, and M. U. Munir.
+	A systematic review of AI-based techniques for automated waste classification.
+	\textit{Sensors}, 25(10):3181, 2025.
+	\url{https://doi.org/10.3390/s25103181}
+
+	\bibitem{bawankule2023}
+	R. Bawankule, V. Gaikwad, I. Kulkarni, S. Kulkarni, A. Jadhav, and N. Ranjan.
+	Visual detection of waste using YOLOv8.
+	In \textit{2023 International Conference on Sustainable Computing and Smart Systems (ICSCSS)}, pages 869--873, 2023.
+	\url{https://doi.org/10.1109/ICSCSS57650.2023.10169688}
+
+	\bibitem{shourie2024}
+	P. Shourie, V. Anand, D. Upadhyay, S. Devliyal, and S. Gupta.
+	Smart waste management: VGG16-based classification system for organic and recyclable materials.
+	In \textit{2024 7th International Conference on Circuit Power and Computing Technologies (ICCPCT)}, volume 1, pages 1410--1414. IEEE, 2024.
+
+	\bibitem{selvaraju2017}
+	Ramprasaath R. Selvaraju, Michael Cogswell, Abhishek Das, Ramakrishna Vedantam, Devi Parikh, and Dhruv Batra.
+	Grad-CAM: Visual explanations from deep networks via gradient-based localization.
+	In \textit{Proceedings of the IEEE International Conference on Computer Vision (ICCV)}, pages 618--626, 2017.
+
+	\bibitem{tan2019}
+	Mingxing Tan and Quoc Le.
+	EfficientNet: Rethinking model scaling for convolutional neural networks.
+	In \textit{Proceedings of the 36th International Conference on Machine Learning (ICML)}, pages 6105--6114, 2019.
+
+	\bibitem{sandler2018}
+	Mark Sandler, Andrew Howard, Menglong Zhu, Andrey Zhmoginov, and Liang-Chieh Chen.
+	MobileNetV2: Inverted residuals and linear bottlenecks.
+	In \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 4510--4520, 2018.
+
+	\bibitem{he2016}
+	Kaiming He, Xiangyu Zhang, Shaoqing Ren, and Jian Sun.
+	Deep residual learning for image recognition.
+	In \textit{Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)}, pages 770--778, 2016.
+
+	\bibitem{akiba2019}
+	Takuya Akiba, Shotaro Sano, Toshihiko Yanase, Takeru Ohta, and Masanori Koyama.
+	Optuna: A next-generation hyperparameter optimization framework.
+	In \textit{Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery \& Data Mining}, pages 2623--2631, 2019.
+
+	\bibitem{radford2021}
+	Alec Radford, Jong Wook Kim, Chris Hallacy, Aditya Ramesh, Gabriel Goh, Sandhini Agarwal, Girish Sastry, Amanda Askell, Pamela Mishkin, Jack Clark, Gretchen Krueger, and Ilya Sutskever.
+	Learning transferable visual models from natural language supervision.
+	In \textit{Proceedings of the 38th International Conference on Machine Learning (ICML)}, pages 8748--8763. PMLR, 2021.
+
+	\bibitem{krawetz2013}
+	Neal Krawetz.
+	Kind of like that.
+	\textit{The Hacker Factor Blog}, 21 January 2013.
+	\url{https://www.hackerfactor.com/blog/index.php?/archives/529-Kind-of-Like-That.html}
+
+	\bibitem{zauner2010}
+	Christoph Zauner.
+	\textit{Implementation and Benchmarking of Perceptual Image Hash Functions}.
+	Master's thesis, Upper Austria University of Applied Sciences, Hagenberg Campus, 2010.
+	\url{https://www.phash.org/docs/pubs/thesis_zauner.pdf}
+
+	\bibitem{howardruder2018}
+	Jeremy Howard and Sebastian Ruder.
+	Universal language model fine-tuning for text classification.
+	In \textit{Proceedings of the 56th Annual Meeting of the Association for Computational Linguistics}, pages 328--339, 2018.
+
+	\bibitem{babe2025}
+	A. Babé, R. Cuingnet, M. Scuturici, and S. Miguet.
+	Generalization abilities of foundation models in waste classification.
+	\textit{Waste Management}, 198:187--197, 2025.
+	\url{https://doi.org/10.1016/j.wasman.2025.02.032}
+
+	\bibitem{single2023}
+	S. Single, S. Iranmanesh, and R. Raad.
+	RealWaste: A novel real-life data set for landfill waste classification using deep learning.
+	\textit{Information}, 14(12):633, 2023.
+	\url{https://doi.org/10.3390/info14120633}
+
+	\bibitem{kumsetty2022}
+	N. Kumsetty, A. Bhat Nekkare, S. S., et al.
+	TrashBox: Trash detection and classification using quantum transfer learning.
+	In \textit{FRUCT 2022}, 2022.
+	\url{https://doi.org/10.23919/FRUCT54823.2022.9770922}
+
+	\bibitem{thung2016}
+	G. Thung and M. Yang.
+	Classification of trash for recyclability status.
+	Technical report, Stanford University CS229, 2016.
+
+	\bibitem{geirhos2020}
+	Robert Geirhos, Jörn-Henrik Jacobsen, Claudio Michaelis, Richard Zemel, Wieland Brendel, Matthias Bethge, and Felix A. Wichmann.
+	Shortcut learning in deep neural networks.
+	\textit{Nature Machine Intelligence}, 2(11):665--673, 2020.
+
+	\bibitem{azzahra2026}
+	N. Azzahra, A. Hermawan, Junaedi, and K. Y. Edy.
+	Impact of dataset background on deep learning-based waste classification.
+	\textit{Jurnal RESTI}, 10(3):580--589, 2026.
+	\url{https://doi.org/10.29207/resti.v10i3.6965}
+
+	\bibitem{ijaz2026}
+	M. Ijaz, S. U. R. Khan, A. U. Rehman, T. Asif, S. Vollmer, A. Dengel, and M. N. Asim.
+	GlobalWasteData: A large-scale, integrated dataset for robust waste classification and environmental monitoring.
+	arXiv:2602.07463, 2026.
+	\url{https://arxiv.org/abs/2602.07463}
+
+	\bibitem{dietterich1998}
+	Thomas G. Dietterich.
+	Approximate statistical tests for comparing supervised classification learning algorithms.
+	\textit{Neural Computation}, 10(7):1895--1923, 1998.
+
+	\bibitem{gulrajani2021}
+	Ishaan Gulrajani and David Lopez-Paz.
+	In search of lost domain generalization.
+	In \textit{International Conference on Learning Representations (ICLR)}, 2021.
+
+	\bibitem{kaggle_garbage}
+	Arshnoor7389.
+	Garbage classification dataset.
+	Kaggle. \url{https://www.kaggle.com/datasets/arshnoor7389/garbage-classification-dataset}
+
+	\bibitem{kaggle_garbage12}
+	Mostafa Abla.
+	Garbage classification (12 classes).
+	Kaggle. \url{https://www.kaggle.com/datasets/mostafaabla/garbage-classification}
+
+	\bibitem{roboflow_waste}
+	Thesis Project SACR3.
+	Classification model for waste materials in residential areas.
+	Roboflow Universe. \url{https://universe.roboflow.com/thesis-project-sacr3/classification-model-for-waste-materials-in-residential-areas/dataset/4}
+
+	\bibitem{russakovsky2015imagenet}
+	O. Russakovsky, J. Deng, H. Su, J. Krause, S. Satheesh, S. Ma, Z. Huang, A. Karpathy, A. Khosla, M. Bernstein, A. C. Berg, and L. Fei-Fei, ``ImageNet Large Scale Visual Recognition Challenge,'' \textit{International Journal of Computer Vision (IJCV)}, vol. 115, no. 3, pp. 211--252, 2015.
+
+
+\end{thebibliography}
+
 \end{document}
