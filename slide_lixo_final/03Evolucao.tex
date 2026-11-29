@@ -1,5 +1,24 @@
 \section{Evolução do projeto}
-
+\begin{frame}{Interpretabilidade com Grad-CAM}
+	\begin{columns}[c]
+		\begin{column}{0.48\textwidth}
+			\textbf{Modelo apenas com Roboflow:}
+			\begin{itemize}
+				\item \textbf{99,5\%} de acurácia na própria base.
+				\item \textbf{1,5\%} no TrashNet (6 de 403 imagens de papelão).
+			\end{itemize}
+		\end{column}
+		
+		\begin{column}{0.50\textwidth}
+			\begin{figure}
+				\centering
+				\caption{Grad-CAM no modelo}
+				\includegraphics[width=\textwidth]{imagens/grad-antigo}
+				\\\small{\textbf{Fonte:} Elaborada pelo autor com Matplotlib}
+			\end{figure}
+		\end{column}
+	\end{columns}
+\end{frame}
 
 \begin{frame}
 
@@ -48,22 +67,11 @@
 		\item 4 bases públicas.
 		\item 35.603 imagens indexadas.
 		\item 3.121 imagens redundantes.
-		\item 15.707 imagens no dataset combinado (fiquei em duvida dessa info).
+		\item 15.707 imagens no dataset combinado.
 	\end{itemize} 
 	
 \end{frame}
 
-
-\begin{frame}{Interpretabilidade com Grad-CAM}
-	Na apresentação intermediária, mostramos que tivemos problema com a generalização do modelo.
-	\begin{figure}[!htbp]
-		\centering
-		\caption{GradCAM anterior}
-		\includegraphics[scale=0.2]{imagens/grad-antigo}
-		\\\small{\textbf{Fonte:} Elaborada pelo autor com Matplotlib}%
-	\end{figure}
-	
-\end{frame}
 \begin{frame}{Interpretabilidade com Grad-CAM}
 	A ativação acompanha o objeto (embalagem longa vida e tampa plástica) em vez de se dispersar pelo cenário.
 	\begin{figure}[!htbp]
