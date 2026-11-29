@@ -26,6 +26,8 @@
 \usepackage{fancyhdr}
 \usepackage{microtype}
 \usepackage[hidelinks]{hyperref}
+\usepackage{tabularx}
+\usepackage{placeins}
 
 % ----------- Cabeçalho -----------
 \pagestyle{fancy}
@@ -159,7 +161,7 @@ A divisão global 70/15/15 (treino, validação e teste) foi feita por cluster, 
 
 O treinamento utilizou imagens de entrada 224 \(\times\) 224, lote 256, AdamW (taxas de \(3 \times 10^{-4}\) no \emph{backbone} e \(1 \times 10^{-3}\) na camada final), \emph{weight decay} de \(10^{-4}\), corte de gradiente em 5,0, \emph{label smoothing} de 0,1, precisão mista e semente 42. Cada modelo treinou por até 30 épocas, com três de \emph{warmup}, e \emph{early stopping} após cinco épocas sem melhora no Macro-F1 de validação.
 
-No treino, aplicamos como técnicas de \emph{data augumentation} recorte aleatório (escala 0,6--1,0), espelhamento horizontal, rotação de até \(15^\circ\), variação de cor, escala de cinza (0,05) e \emph{random erasing} (0,2). Na avaliação, usamos redimensionamento para 255 pixels, recorte central de 224 e normalização ImageNet. O desbalanceamento foi tratado no treino com WeightedRandomSampler, que aumenta a amostragem de classes minoritária proporcionalmente ao parâmetro \alpha. Utilizamos \(\alpha=0\) no combinado (razão de desbalanceamento 2,31), 0,5 no TrashBox (5,9) e 0,75 no Kaggle (15,9).
+No treino, aplicamos como técnicas de \emph{data augumentation} recorte aleatório (escala 0,6--1,0), espelhamento horizontal, rotação de até \(15^\circ\), variação de cor, escala de cinza (0,05) e \emph{random erasing} (0,2). Na avaliação, usamos redimensionamento para 255 pixels, recorte central de 224 e normalização ImageNet. O desbalanceamento foi tratado no treino com WeightedRandomSampler, que aumenta a amostragem de classes minoritária proporcionalmente ao parâmetro \(\alpha\). Utilizamos \(\alpha=0\) no combinado (razão de desbalanceamento 2,31), 0,5 no TrashBox (5,9) e 0,75 no Kaggle (15,9).
 
 Para avaliar os hiperparâmetros, utilizamos Optuna \cite{akiba2019}, com amostrador TPE e podador \emph{MedianPruner}. Foram 20 tentativas de até 12 épocas, avaliadas pelo Macro-F1 de validação. A melhor configuração (tentativa 13) utilizou taxas de aprendizado de \(2,21 \times 10^{-4}\) no \emph{backbone} e \(4,92 \times 10^{-4}\) na saída, \emph{weight decay} de \(6,66 \times 10^{-6}\), \emph{label smoothing} de 0,197, \(\alpha=0,809\), \emph{batch size} 16 e imagens de 256 pixels. A busca, inicialmente planejada para \emph{log loss}, passou a utilizar Macro-F1 por ser a métrica principal e mais adequada ao desbalanceamento.
 
@@ -175,39 +177,26 @@ Para disponibilizar a funcionalidade em dispositivos móveis, exportamos o model
 
 A Tabela~\ref{tab:datasets} resume as quatro bases após a curadoria. As versões por fonte totalizam 35.520 imagens, mas o conjunto combinado não corresponde à soma bruta, pois imagens equivalentes podem aparecer em mais de uma base. O TrashNet \cite{thung2016}, com poucas amostras e muitas imagens semelhantes às demais fontes, foi utilizado apenas para integração no conjunto de dados combinado. Os demais conjuntos foram utilizados também para treinamento de modelos. O Roboflow \cite{roboflow_waste}, base de Bawankule \emph{et al.} \cite{bawankule2023}, foi convertido de anotações YOLO para pastas de classificação. Após remover imagens corrompidas, sem anotações ou com múltiplos objetos rotulados, e padronizar os nomes, restaram 9.307 imagens em nove classes.
 
-\begin{longtable}[]{@{}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2262}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2024}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1429}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1071}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1190}}@{}}
-	\caption{Quantidade de imagens por base de dados e divisão experimental após a curadoria.}\label{tab:datasets}                                                                                                                                       \\
-	\toprule\noalign{}
-	\begin{minipage}[b]{\linewidth}\raggedright
-		Base de dados
-	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                 Número de classes
-	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                  Número de imagens
-	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                   Treinamento~
-	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                    Validação
-	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                     Teste~
-	                                                                                     \end{minipage}                                                                                                                      \\
-	\midrule\noalign{}
-	\endhead
-	\bottomrule\noalign{}
-	\endlastfoot
-	TrashNet \cite{thung2016}                   & 6                                           & 2.356                                       & 1.680                                       & 322                                         & 354            \\
-	Kaggle Garbage \cite{kaggle_garbage}        & 6                                           & 9.854                                       & 6.899                                       & 1.478                                       & 1.477          \\
-	TrashBox \cite{kumsetty2022}                & 9                                           & 14.003                                      & 9.806                                       & 2.098                                       & 2.099          \\
-	Roboflow Waste \cite{roboflow_waste}        & 9                                           & 9.307                                       & 6.513                                       & 1.402                                       & 1.392          \\
-	Total das projeções                         & --                                          & 35.520                                      & 24.898                                      & 5.300                                       & 5.322          \\
-	\textbf{Combinado}                          & \textbf{8}                                  & \textbf{15.707}                             & \textbf{9.509}                              & \textbf{1.986}                              & \textbf{4.212} \\
-\end{longtable}
+\begin{table}[htbp]
+	\centering
+	\small
+	\setlength{\tabcolsep}{5pt}
+	\caption{Quantidade de imagens por base de dados e divisão experimental após a curadoria.}
+	\label{tab:datasets}
+	\begin{tabularx}{\textwidth}{@{} l *{5}{>{\centering\arraybackslash}X} @{}}
+		\toprule
+		\textbf{Base de dados}               & \textbf{Número de classes} & \textbf{Número de imagens} & \textbf{Treinamento} & \textbf{Validação} & \textbf{Teste} \\
+		\midrule
+		TrashNet \cite{thung2016}            & 6                          & 2.356                      & 1.680                & 322                & 354            \\
+		Kaggle Garbage \cite{kaggle_garbage} & 6                          & 9.854                      & 6.899                & 1.478              & 1.477          \\
+		TrashBox \cite{kumsetty2022}         & 9                          & 14.003                     & 9.806                & 2.098              & 2.099          \\
+		Roboflow Waste \cite{roboflow_waste} & 9                          & 9.307                      & 6.513                & 1.402              & 1.392          \\
+		\midrule
+		Total das projeções                  & --                         & 35.520                     & 24.898               & 5.300              & 5.322          \\
+		\textbf{Combinado}                   & \textbf{8}                 & \textbf{15.707}            & \textbf{9.509}       & \textbf{1.986}     & \textbf{4.212} \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
 
 No conjunto combinado, o treino foi balanceado tomando a mesma quantidade de imagens por fonte em cada classe (limitado pela fonte com menos fotos), o que reduziu a	diferença entre a maior e a menor classe para uma razão de 2,31. O conjunto de teste, por outro lado, junta todos os grupos de teste sem balanceamento artificial: são 4.212 imagens	(1.235 de plastic, 434 de cardboard, 486 de glass, 437 de medical, 664 de metal, 319 de organic, 440 de paper e 197 de tetra\_pack), refletindo a distribuição real dos dados.
 
@@ -278,37 +267,23 @@ Nos treinos de 50 épocas, os modelos de base única tiveram bons resultados nos
 
 A Tabela~\ref{tab:cross-domain} compara as bases nas quatro classes comuns. O modelo combinado obteve a maior média externa (0,798), seguido por Kaggle (0,771), TrashBox (0,743) e Roboflow (0,499). Os respectivos \emph{gaps} entre domínio de origem e domínios externos foram 0,113, 0,116, 0,196 e 0,497. O combinado possui apenas dois testes externos independentes (Garbage12 e RealWaste), pois os testes internos já integram seu conjunto. Incluir esses testes elevaria artificialmente sua média para 0,872, contra 0,751 do TrashBox, 0,733 do Kaggle e 0,506 do Roboflow; por isso, foram excluídos do \emph{ranking}.
 
-\begin{longtable}[]{@{}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1367}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1439}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.2230}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.3597}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.0360}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 10\tabcolsep) * \real{0.1007}}@{}}
-	\caption{Comparação entre domínios no subconjunto comum de quatro classes.}\label{tab:cross-domain}                                                                                                                                                \\
-	\toprule\noalign{}
-	\begin{minipage}[b]{\linewidth}\raggedright
-		Base de treinamento
-	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                 Nº de bases de teste
-	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                  Desempenho no domínio de origem
-	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                   Média da acurácia balanceada nos domínios externos
-	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                    \emph{Gap}
-	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                     Cobertura~
-	                                                                                     \end{minipage}                                                                                                                    \\
-	\midrule\noalign{}
-	\endhead
-	\bottomrule\noalign{}
-	\endlastfoot
-	Combinado                                   & 2                                           & 0,911                                       & \textbf{0,798}                                     & 0,113                                       & 0,516 \\
-	Kaggle                                      & 4                                           & 0,887                                       & 0,771                                              & 0,116                                       & 0,568 \\
-	TrashBox                                    & 4                                           & 0,939                                       & 0,743                                              & 0,196                                       & 0,640 \\
-	Roboflow                                    & 4                                           & 0,997                                       & 0,499                                              & 0,497                                       & 0,647 \\
-\end{longtable}
+\begin{table}[htbp]
+	\centering
+	\small
+	\setlength{\tabcolsep}{5pt}
+	\caption{Comparação entre domínios no subconjunto comum de quatro classes.}
+	\label{tab:cross-domain}
+	\begin{tabularx}{\textwidth}{@{} l *{5}{>{\centering\arraybackslash}X} @{}}
+		\toprule
+		\textbf{Base de treinamento} & \textbf{Nº de bases de teste} & \textbf{Desempenho no domínio de origem} & \textbf{Média da acurácia bal. nos domínios externos} & \textbf{\emph{Gap}} \\
+		\midrule
+		Combinado                    & 2                             & 0,911                                    & \textbf{0,798}                                        & \textbf{0,113}      \\
+		Kaggle                       & 4                             & 0,887                                    & 0,771                                                 & 0,116               \\
+		TrashBox                     & 4                             & 0,939                                    & 0,743                                                 & 0,196               \\
+		Roboflow                     & 4                             & 0,997                                    & 0,499                                                 & 0,497               \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
 
 
 \subsection{Otimização de hiperparâmetros}\label{otimizauxe7uxe3o-de-hiperparuxe2metros}
@@ -319,45 +294,22 @@ O retreinamento com a melhor configuração do Optuna ficou abaixo da configura�
 
 Retreinamos as três arquiteturas por até 30 épocas no conjunto combinado (Tabela~\ref{tab:architectures}). A EfficientNet-B0 liderou no teste, com Macro-F1 de 0,901, seguida por MobileNetV2 (0,894) e ResNet18 (0,875). A vantagem foi de 0,026 sobre a ResNet18 e 0,007 sobre a MobileNetV2. A diferença em relação ao treino de 50 épocas (0,904) é pequena e não altera a ordem.
 
-\begin{longtable}[]{@{}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1136}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0379}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.0455}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1515}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1212}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.2045}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 16\tabcolsep) * \real{0.1591}}@{}}
-	\caption{Desempenho das três arquiteturas no teste do conjunto combinado (4.212 imagens, 30 épocas de treino).}\label{tab:architectures}                                                                                                                                                                                                                                                       \\
-	\toprule\noalign{}
-	\begin{minipage}[b]{\linewidth}\raggedright
-		Arquitetura
-	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                 Nº de parâmetros
-	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                  GMACs
-	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                   Épocas
-	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                    Melhor
-	                                                                    \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                     Macro-F1 (validação)
-	                                                                                     \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                                      Macro-F1 (teste)
-	                                                                                                      \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                                                       Acurácia balanceada (teste)
-	                                                                                                                       \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                                                                                        Acurácia (teste)~
-	                                                                                                                                        \end{minipage}                                                                                                                                                                                                             \\
-	\midrule\noalign{}
-	\endhead
-	\bottomrule\noalign{}
-	\endlastfoot
-	EfficientNet-B0                             & 5,3 M                                       & 0,39                                        & 17                                          & 12                                          & 0,925                                       & \textbf{0,901}                              & \textbf{0,921}                              & \textbf{0,893} \\
-	MobileNetV2                                 & 3,5 M                                       & 0,30                                        & 23                                          & 18                                          & 0,917                                       & 0,894                                       & 0,911                                       & 0,884          \\
-	ResNet18                                    & 11,7 M                                      & 1,81                                        & 28                                          & 23                                          & 0,907                                       & 0,875                                       & 0,897                                       & 0,867          \\
-\end{longtable}
+\begin{table}[htbp]
+	\centering
+	\small
+	\setlength{\tabcolsep}{4pt} % Reduz ligeiramente o espaço lateral entre colunas
+	\caption{Desempenho das três arquiteturas no teste do conjunto combinado (4.212 imagens, 30 épocas de treino).}
+	\label{tab:architectures}
+	\begin{tabularx}{\textwidth}{@{} l *{8}{>{\centering\arraybackslash}X} @{}}
+		\toprule
+		\textbf{Arquitetura} & \textbf{Nº de parâm.} & \textbf{GMACs} & \textbf{Épocas} & \textbf{Melhor época} & \textbf{Macro-F1 (val.)} & \textbf{Macro-F1 (teste)} & \textbf{Acurácia bal. (teste)} & \textbf{Acurácia (teste)} \\
+		\midrule
+		EfficientNet-B0      & 5,3 M                 & 0,39           & 17              & 12                    & 0,925                    & \textbf{0,901}            & \textbf{0,921}                 & \textbf{0,893}            \\
+		MobileNetV2          & 3,5 M                 & 0,30           & 23              & 18                    & 0,917                    & 0,894                     & 0,911                          & 0,884                     \\
+		ResNet18             & 11,7 M                & 1,81           & 28              & 23                    & 0,907                    & 0,875                     & 0,897                          & 0,867                     \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
 
 No fim do \emph{warmup}, o Macro-F1 foi 0,725 na EfficientNet-B0, 0,733 na MobileNetV2 e 0,652 na ResNet18. Como apenas a camada final é treinada nessa etapa, o resultado indica que os filtros pré-treinados da ResNet18 separam pior as classes inicialmente, exigindo mais épocas para convergir (23, contra 12 e 18). A MobileNetV2 alcançou 99,2\% do Macro-F1 da B0 com dois terços dos parâmetros e três quartos das operações. Já a ResNet18 realizou 4,6 vezes mais operações que a B0 e obteve o pior resultado. A diferença de macro-F1 entre a MobileNetV2 e a EfficientNet-B0 não foi grande o suficiente para, com apenas uma semente e sem testes estatísticos, ser considerada significativa.
 
@@ -368,33 +320,22 @@ As redes apresentaram dificuldades semelhantes por classe: paper teve o menor F1
 Avaliamos os três modelos treinados com o \emph{dataset} combinado no Garbage12 e no RealWaste, considerando as seis classes comuns. Por isso, os resultados diferem da Tabela~\ref{tab:cross-domain}, que utiliza quatro classes comuns entre os conjuntos de dados iniciais.
 
 
-\begin{longtable}[]{@{}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.0943}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2579}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.1761}}
-	>{\raggedright\arraybackslash}p{(\columnwidth - 8\tabcolsep) * \real{0.2138}}@{}}
-	\caption{Acurácia balanceada restrita nas seis classes comuns, nos dois conjuntos externos.}\label{tab:external}                                                                                       \\
-	\toprule\noalign{}
-	\begin{minipage}[b]{\linewidth}\raggedright
-		Arquitetura
-	\end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                 Acurácia balanceada restrita no Garbage12
-	                 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                  Acurácia balanceada restrita no RealWaste
-	                                  \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                   Média nos conjuntos externos
-	                                                   \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-		                                                                    Acurácia de implantação média~
-	                                                                    \end{minipage}                                                                                         \\
-	\midrule\noalign{}
-	\endhead
-	\bottomrule\noalign{}
-	\endlastfoot
-	EfficientNet-B0                             & 0,897                                       & \textbf{0,640}                              & \textbf{0,769}                              & \textbf{0,367} \\
-	MobileNetV2                                 & \textbf{0,901}                              & 0,564                                       & 0,732                                       & 0,350          \\
-	ResNet18                                    & 0,864                                       & 0,601                                       & 0,732                                       & 0,354          \\
-\end{longtable}
+\begin{table}[htbp]
+	\centering
+	\small
+	\setlength{\tabcolsep}{5pt}
+	\caption{Acurácia balanceada restrita nas seis classes comuns, nos dois conjuntos externos.}
+	\label{tab:external}
+	\begin{tabularx}{\textwidth}{@{} l *{3}{>{\centering\arraybackslash}X} @{}}
+		\toprule
+		\textbf{Arquitetura} & \textbf{Acurácia balanceada restrita no Garbage12} & \textbf{Acurácia balanceada restrita no RealWaste} & \textbf{Média nos conjuntos externos} \\
+		\midrule
+		EfficientNet-B0      & 0,897                                              & \textbf{0,640}                                     & \textbf{0,769}                        \\
+		MobileNetV2          & \textbf{0,901}                                     & 0,564                                              & 0,732                                 \\
+		ResNet18             & 0,864                                              & 0,601                                              & 0,732                                 \\
+		\bottomrule
+	\end{tabularx}
+\end{table}
 
 No Garbage12, as redes ficaram próximas em acurária balanceada restrita (0,864 a 0,901), com leve vantagem da MobileNetV2 sobre a B0 (0,901 contra 0,897). A cobertura de 0,295 explica a queda da acurácia de implantação: apenas 3.671 das 12.450 imagens pertencem a classes conhecidas. No RealWaste, a EfficientNet-B0 obteve o melhor resultado (0,640), seguida pela ResNet18 (0,601) e MobileNetV2 (0,564).
 
@@ -409,10 +350,12 @@ Após a integração de diferentes conjuntos de dados, o Grad-CAM confirmou melh
 	\IfFileExists{fig/grad_cam_relat_final.png}{\includegraphics[width=0.9\linewidth]{grad_cam_relat_final.png}}{\fbox{\parbox[c][4cm][c]{0.9\linewidth}{\centering Inserir imagem: Grad-CAM após a curadoria}}}
 	\caption{Grad-CAM após a curadoria, no modelo combinado.}
 	\label{fig:grad_cam_relat_final}
+	\vspace{0.8cm}
 \end{figure}
 
 Exportamos o modelo final treinado com a EfficientNet-B0 para ONNX com três saídas: pontuações das oito classes, mapas de ativação de dimensão \(1280 \times 7 \times 7\) e pesos da camada final de dimensão \(8 \times 1280\). O aplicativo Android calcula o Grad-CAM localmente com ONNX Runtime Mobile, sem internet. O APK tem 62 MB, dos quais 16 MB correspondem ao modelo. A exportação foi validada contra o PyTorch nas 4.212 imagens de teste (concordância top-1 de 1,000000) e em 24 casos do aplicativo (diferença máxima de 0,0000), com diferença inferior a \(2 \times 10^{-3}\) no Grad-CAM. Também calibramos, apenas na validação, um limiar de confiança de 0,52, que cobre 94\% das imagens com 95,1\% de acurácia; abaixo dele, o aplicativo exibe um aviso de baixa confiança.
 
+\FloatBarrier
 \section{Conclusão e Trabalhos Futuros}\label{conclusuxe3o-e-trabalhos-futuros}
 
 O projeto partiu de dois problemas: fragmentação das bases e baixa interpretabilidade dos modelos. A integração com auxílio do CLIP e a deduplicação por hashes resultaram em 15.707 imagens em oito classes, sem vazamento entre divisões e com pipeline reprodutível no DVC. Na avaliação entre fontes, o modelo combinado superou os modelos de base única em acurácia média balanceada (média 0,798, contra 0,771 do Kaggle, 0,743 do TrashBox e 0,499 do Roboflow). Entre arquiteturas, a EfficientNet-B0 obteve a melhor acurácia balanceada média externa (0,769 contra 0,732). O Grad-CAM revelou o viés de fundo inicial e confirmou melhorias após a curadoria. O modelo final também foi implantado em aplicativo Android com explicação visual local.
