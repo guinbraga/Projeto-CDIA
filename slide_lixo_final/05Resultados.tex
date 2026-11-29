@@ -2,67 +2,67 @@
 
 
 \begin{frame}{Comparação entre arquiteturas}
-	
+
 	\centering
 	Foram comparadas três arquiteturas utilizando
 	a mesma base de dados e a mesma configuração de treinamento.
-	
+
 	\vspace{0.5cm}
-	
+
 	\begin{columns}[T,onlytextwidth]
-		
+
 		% EfficientNet
 		\column{0.32\textwidth}
 		\begin{block}{EfficientNet-B0}
 			\centering
 			\vspace{0.2cm}
 			{\Huge\color{UELGreen}\textbf{0,901}}
-			
+
 			\vspace{0.18cm}
 			\textbf{Macro-F1}
-			
+
 			\vspace{0.2cm}
 			\small Modelo com melhor resultado.
 		\end{block}
-		
+
 		% MobileNet
 		\column{0.32\textwidth}
 		\begin{block}{MobileNetV2}
 			\centering
 			\vspace{0.2cm}
 			{\Huge\color{UELGreen}\textbf{0,894}}
-			
+
 			\vspace{0.15cm}
 			\textbf{Macro-F1}
-			
+
 			\vspace{0.2cm}
 			\small Alternativa mais leve.
 		\end{block}
-		
+
 		% ResNet
 		\column{0.32\textwidth}
 		\begin{block}{ResNet18}
 			\centering
 			\vspace{0.2cm}
 			{\Huge\color{UELGreen}\textbf{0,875}}
-			
+
 			\vspace{0.18cm}
 			\textbf{Macro-F1}
-			
+
 			\vspace{0.2cm}
 			\small Menor resultado entre as três.
 		\end{block}
-		
+
 	\end{columns}
-	
+
 	\vspace{0.4cm}
-	
-	
+
+
 	\vspace{0.1cm}
 	\centering
 	\footnotesize
 	Métrica calculada no conjunto de teste do dataset combinado.
-	
+
 \end{frame}
 
 
@@ -71,129 +71,121 @@
 	\begin{itemize}
 		\item 	Muitas imagens de plástico foram confundidas com papel.
 		\item A classe paper teve o pior F1 entre as arquiteturas: 0,819, 0,803 e 0,787.
-		\item 	A classe plastic apresentou o menor recall: 0,802, 0,808 e 0,783.		
+		\item 	A classe plastic apresentou o menor recall: 0,802, 0,808 e 0,783.
 		\item O modelo não sabe rejeitar uma classe desconhecida (várias imagens de materiais diferentes foram classificadas incorretamente como medical)
 	\end{itemize}
 
 \end{frame}
 
 \begin{frame}{Generalização entre diferentes bases}
-	
+
 	\small
 	Para avaliar a capacidade de generalização, os modelos
 	foram testados em bases diferentes daquela utilizada
 	durante o treinamento.
-	
+
 	\vspace{0.3cm}
-	
+
 	\centering
 	\begin{tabular}{lcccc}
 		\toprule
 		\textbf{Base de treinamento} &
-		\textbf{Própria base} &
-		\textbf{Outras bases} &
-		\textbf{Gap} & \\
+		\textbf{Própria base}        &
+		\textbf{Outras bases}        &
+		\textbf{Gap}                 &                                \\
 		\midrule
-		Combinado & 0,911 & \textbf{0,798} & 0,113 \\
-		Kaggle    & 0,887 & 0,771 & 0,116  \\
-		TrashBox  & 0,939 & 0,743 & 0,196  \\
-		Roboflow  & 0,997 & 0,499 & 0,497 \\
+		Combinado                    & 0,911 & \textbf{0,798} & 0,113 \\
+		Kaggle                       & 0,887 & 0,771          & 0,116 \\
+		TrashBox                     & 0,939 & 0,743          & 0,196 \\
+		Roboflow                     & 0,997 & 0,499          & 0,497 \\
 		\bottomrule
 	\end{tabular}
-	
+
 	\vspace{0.4cm}
 
 	\footnotesize
 	\textbf{Gap:} diferença entre o desempenho na própria base e a
-	média nas outras bases. 
-	
+	média nas outras bases.
+
 \end{frame}
 
 \begin{frame}{Avaliação em bases externas}
-	
-	Realizamos testes em duas bases que não participaram de nenhuma etapa do treinamento.
-	
+
+	Realizamos testes em duas bases que não participaram de nenhuma etapa do treinamento, avaliando pela acurácia balanceada restrita
+
 	\vspace{0.6cm}
-	
+
 	\centering
 	\begin{tabular}{lccc}
 		\toprule
-		\textbf{} &
-		\textbf{Garbage12} &
-		\textbf{RealWaste} \\
+		\textbf{}                      &
+		\textbf{Garbage12}             &
+		\textbf{RealWaste}                              \\
 		\midrule
-		\textbf{Cobertura} & 0,295 & 0,737 \\
+		\textbf{Quantidade de imagens} & 12.450 & 4.752 \\
 		\bottomrule
 	\end{tabular}
-	
+
 	\vspace{0.6cm}
-	
-	\textbf{Cobertura:} proporção de imagens
-	cujas classes são reconhecidas pelo modelo.
-	
-	\textbf{Acurácia balanceada restrita:} desempenho nas classes que o modelo conhece.	
-	
+
+
+	\textbf{Acurácia balanceada restrita:} desempenho nas classes que o modelo conhece.
+
 \end{frame}
 
 
 
 \begin{frame}{Avaliação em bases externas}
-	
+
 	\centering
 	\begin{tikzpicture}
 		\begin{axis}[
-			ybar,
-			bar width=12pt,
-			width=0.9\textwidth,
-			height=6cm,
-			ymin=0,
-			ymax=105,
-			ylabel={Acurácia balanceada restrita (\%)},
-			symbolic x coords={Garbage12, RealWaste},
-			xtick=data,
-			enlarge x limits=0.35,
-			legend style={
-				at={(0.5,-0.18)},
-				anchor=north,
-				legend columns=3
-			},
-			nodes near coords,
-			nodes near coords style={
-				font=\scriptsize,
-				/pgf/number format/fixed,
-				/pgf/number format/precision=1
-			},
-			ymajorgrids=true,
-			grid style=dashed,
+				ybar,
+				bar width=12pt,
+				width=0.9\textwidth,
+				height=6cm,
+				ymin=0,
+				ymax=105,
+				ylabel={Acurácia balanceada restrita (\%)},
+				symbolic x coords={Garbage12, RealWaste},
+				xtick=data,
+				enlarge x limits=0.35,
+				legend style={
+						at={(0.5,-0.18)},
+						anchor=north,
+						legend columns=3
+					},
+				nodes near coords,
+				nodes near coords style={
+						font=\scriptsize,
+						/pgf/number format/fixed,
+						/pgf/number format/precision=1
+					},
+				ymajorgrids=true,
+				grid style=dashed,
 			]
-			
+
 			\addplot coordinates {
-				(Garbage12,89.7)
-				(RealWaste,64.0)
-			};
-			
+					(Garbage12,89.7)
+					(RealWaste,64.0)
+				};
+
 			\addplot coordinates {
-				(Garbage12,90.1)
-				(RealWaste,56.4)
-			};
-			
+					(Garbage12,90.1)
+					(RealWaste,56.4)
+				};
+
 			\addplot coordinates {
-				(Garbage12,86.4)
-				(RealWaste,60.1)
-			};
-			
+					(Garbage12,86.4)
+					(RealWaste,60.1)
+				};
+
 			\legend{EfficientNet-B0, MobileNetV2, ResNet18}
-			
-			% Cobertura das bases
-			\node[font=\small\bfseries] at (axis cs:Garbage12,101)
-			{Cobertura: 29,5\%};
-			
-			\node[font=\small\bfseries] at (axis cs:RealWaste,101)
-			{Cobertura: 73,7\%};
-			
+
+
 		\end{axis}
 	\end{tikzpicture}
-	
+
 \end{frame}
 
 
