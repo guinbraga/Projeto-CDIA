@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.10.22)  28 NOV 2026 17:11
+This is pdfTeX, Version 3.141592653-2.6-1.40.28 (MiKTeX 25.12) (preloaded format=pdflatex 2026.8.12)  28 NOV 2026 21:29
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -6,12 +6,12 @@ entering extended mode
 (template.tex
 LaTeX2e <2025-11-01>
 L3 programming layer <2025-12-24>
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
-Document Class: beamer 2026/08/20 v3.78 A class for typesetting presentations
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamer.cls
+Document Class: beamer 2026/01/22 v3.77 A class for typesetting presentations
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemodes.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemodes.
 sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/etoolbox\etoolbox.sty
 Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \etb@tempcnta=\count275
 )
@@ -19,7 +19,7 @@ Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \beamer@tempcount=\count276
 \c@beamerpauses=\count277
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasedecode
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasedecode
 .sty
 \beamer@slideinframe=\count278
 \beamer@minimum=\count279
@@ -28,7 +28,7 @@ Package: etoolbox 2025/10/02 v2.5m e-TeX tools for LaTeX (JAW)
 \beamer@commentbox=\box55
 \beamer@modecount=\count280
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/iftex\iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 )
 \headdp=\dimen148
@@ -75,19 +75,19 @@ Package: iftex 2024/12/12 v1.0g TeX engine tests
 \beamer@toclastsection=\count299
 \beamer@tocsectionnumber=\count300
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoption
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoption
 s.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\keyval.sty
 Package: keyval 2022/05/29 v1.15 key=value parser (DPC)
 \KV@toks@=\toks17
 ))
 \beamer@paperwidth=\skip50
 \beamer@paperheight=\skip51
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.sty
 Package: geometry 2026/03/07 v6.0 Page Geometry
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
 \Gm@cnth=\count301
@@ -103,39 +103,39 @@ Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 \Gm@layoutvoffset=\dimen171
 \Gm@dimlist=\toks18
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/geometry\geometry.cfg))
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/math\pgfmath.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfrcs.st
 y
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
 -common.tex
 \pgfutil@everybye=\toks19
 \pgfutil@tempdima=\dimen172
 \pgfutil@tempdimb=\dimen173
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfutil
 -latex.def
 \pgfutil@abb=\box62
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfrcs.
 code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf\pgf.revision.tex)
 Package: pgfrcs 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfkeys.s
 ty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 .code.tex
 \pgfkeys@pathtoks=\toks20
 \pgfkeys@temptoks=\toks21
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgfkeys
 libraryfiltered.code.tex
 \pgfkeys@tmptoks=\toks22
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmath.code
 .tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathutil.
 code.tex
 \pgf@x=\dimen174
 \pgf@xa=\dimen175
@@ -150,7 +150,7 @@ code.tex
 \c@pgf@countc=\count306
 \c@pgf@countd=\count307
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathparse
 r.code.tex
 \pgfmath@dimen=\dimen182
 \pgfmath@count=\count308
@@ -159,59 +159,59 @@ r.code.tex
 \pgfmath@stack@operand=\toks24
 \pgfmath@stack@operation=\toks25
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.basic.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.trigonometric.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.random.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.comparison.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.base.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.round.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.misc.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfunct
 ions.integerarithmetics.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathcalc.
 code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfmathfloat
 .code.tex
 \c@pgfmathroundto@lastzeros=\count309
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\size11.clo
 File: size11.clo 2025/01/22 v1.4n Standard LaTeX file (size option)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgfcore.
 sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphicx.sty
 Package: graphicx 2024/12/31 v1.2e Enhanced LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\graphics.sty
 Package: graphics 2024/08/06 v1.4g Standard LaTeX Graphics (DPC,SPQR)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\trig.sty
 Package: trig 2023/12/02 v1.11 sin cos tan (DPC)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\graphics.c
 fg
 File: graphics.cfg 2016/06/04 v1.11 sample graphics configuration
 )
 Package graphics Info: Driver file: pdftex.def on input line 106.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics-def\pdftex.def
 File: pdftex.def 2025/09/29 v1.2d Graphics/color driver for pdftex
 ))
 \Gin@req@height=\dimen183
 \Gin@req@width=\dimen184
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/systemlayer\pgfsys.
 sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s.code.tex
 Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@x=\dimen185
@@ -235,38 +235,38 @@ Package: pgfsys 2025-08-29 v3.1.11a (3.1.11a)
 \t@pgf@tokc=\toks28
 \pgf@sys@id@count=\count314
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgf.c
 fg
 File: pgf.cfg 2025-08-29 v3.1.11a (3.1.11a)
 )
 Driver file for pgf: pgfsys-pdftex.def
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-pdftex.def
 File: pgfsys-pdftex.def 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 s-common-pdf.def
 File: pgfsys-common-pdf.def 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 ssoftpath.code.tex
 File: pgfsyssoftpath.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfsyssoftpath@smallbuffer@items=\count315
 \pgfsyssoftpath@bigbuffer@items=\count316
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/systemlayer\pgfsy
 sprotocol.code.tex
 File: pgfsysprotocol.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/xcolor\xcolor.sty
 Package: xcolor 2024/09/29 v3.02 LaTeX color extensions (UK)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics-cfg\color.cfg
 File: color.cfg 2016/01/02 v1.6 sample color configuration
 )
 Package xcolor Info: Driver file: pdftex.def on input line 274.
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\mathcolor.ltx)
 Package xcolor Info: Model `cmy' substituted by `cmy0' on input line 1349.
 Package xcolor Info: Model `hsb' substituted by `rgb' on input line 1353.
 Package xcolor Info: Model `RGB' extended on input line 1365.
@@ -277,13 +277,13 @@ Package xcolor Info: Model `HSB' substituted by `hsb' on input line 1370.
 Package xcolor Info: Model `Gray' substituted by `gray' on input line 1371.
 Package xcolor Info: Model `wave' substituted by `hsb' on input line 1372.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 e.code.tex
 Package: pgfcore 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/math\pgfint.code.
 tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epoints.code.tex
 File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@picminx=\dimen195
@@ -301,19 +301,19 @@ File: pgfcorepoints.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@zx=\dimen263
 \pgf@zy=\dimen264
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathconstruct.code.tex
 File: pgfcorepathconstruct.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@path@lastx=\dimen265
 \pgf@path@lasty=\dimen266
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathusage.code.tex
 File: pgfcorepathusage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@shorten@end@additional=\dimen267
 \pgf@shorten@start@additional=\dimen268
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 escopes.code.tex
 File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfpic=\box64
@@ -321,100 +321,100 @@ File: pgfcorescopes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@layerbox@main=\box66
 \pgf@picture@serial@count=\count317
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 egraphicstate.code.tex
 File: pgfcoregraphicstate.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgflinewidth=\dimen269
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransformations.code.tex
 File: pgfcoretransformations.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@pt@x=\dimen270
 \pgf@pt@y=\dimen271
 \pgf@pt@temp=\dimen272
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 equick.code.tex
 File: pgfcorequick.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eobjects.code.tex
 File: pgfcoreobjects.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epathprocessing.code.tex
 File: pgfcorepathprocessing.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 earrows.code.tex
 File: pgfcorearrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowsep=\dimen273
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eshade.code.tex
 File: pgfcoreshade.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@max=\dimen274
 \pgf@sys@shading@range@num=\count318
 \pgf@shadingcount=\count319
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eimage.code.tex
 File: pgfcoreimage.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 eexternal.code.tex
 File: pgfcoreexternal.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfexternal@startupbox=\box67
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 elayers.code.tex
 File: pgfcorelayers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 etransparency.code.tex
 File: pgfcoretransparency.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 epatterns.code.tex
 File: pgfcorepatterns.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/basiclayer\pgfcor
 erdf.code.tex
 File: pgfcorerdf.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\xxcolor.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\xxcolor.s
 ty
 Package: xxcolor 2003/10/24 ver 0.1
 \XC@nummixins=\count320
 \XC@countmixins=\count321
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\atbegshi-ltx.sty
 Package: atbegshi-ltx 2021/01/10 v1.0c Emulation of the original atbegshi
 package with kernel methods
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hyperref.sty
 Package: hyperref 2025-07-12 v7.01o Hypertext links for LaTeX
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/kvsetkeys\kvsetkeys.sty
 Package: kvsetkeys 2022-10-05 v1.19 Key value parser (HO)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/kvdefinekeys\kvdefine
 keys.sty
 Package: kvdefinekeys 2019-12-19 v1.6 Define keys (HO)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pdfescape\pdfescape.s
 ty
 Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/ltxcmds\ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pdftexcmds\pdftexcmds
 .sty
 Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO
 )
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/infwarerr\infwarerr.s
 ty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
@@ -422,25 +422,25 @@ Package pdftexcmds Info: \pdf@primitive is available.
 Package pdftexcmds Info: \pdf@ifprimitive is available.
 Package pdftexcmds Info: \pdfdraftmode found.
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hycolor\hycolor.sty
 Package: hycolor 2020-01-27 v1.10 Color options for hyperref/bookmark (HO)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\nameref.sty
 Package: nameref 2025-06-21 v2.57 Cross-referencing by name of section
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/refcount\refcount.sty
 Package: refcount 2019/12/15 v3.6 Data extraction from label references (HO)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/gettitlestring\gettit
 lestring.sty
 Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/kvoptions\kvoptions.sty
 Package: kvoptions 2022-06-15 v3.15 Key value format for package options (HO)
 ))
 \c@section@level=\count322
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/stringenc\stringenc.s
 ty
 Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 )
@@ -448,15 +448,15 @@ Package: stringenc 2019/11/29 v1.12 Convert strings between diff. encodings (HO
 \@linkdim=\dimen275
 \Hy@linkcounter=\count323
 \Hy@pagecounter=\count324
- (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
+ (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\pd1enc.def
 File: pd1enc.def 2025-07-12 v7.01o Hyperref: PDFDocEncoding definition (HO)
 Now handling font encoding PD1 ...
 ... no UTF-8 mapping file for font encoding PD1
-) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/intcalc\intcalc.sty
 Package: intcalc 2019/12/15 v1.3 Expandable calculations with integers (HO)
 )
 \Hy@SavedSpaceFactor=\count325
- (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
+ (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\puenc.def
 File: puenc.def 2025-07-12 v7.01o Hyperref: PDF Unicode definition (HO)
 Now handling font encoding PU ...
 ... no UTF-8 mapping file for font encoding PU
@@ -473,17 +473,17 @@ Package hyperref Info: Implicit mode OFF; no redefinition of LaTeX internals.
 Package hyperref Info: Bookmarks ON on input line 4462.
 \c@Hy@tempcnt=\count326
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/url\url.sty
 \Urlmuskip=\muskip17
 Package: url 2013/09/16  ver 3.4  Verb mode for urls, etc.
 )
 LaTeX Info: Redefining \url on input line 4801.
 \XeTeXLinkMargin=\dimen276
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/bitset\bitset.sty
 Package: bitset 2019/12/09 v1.3 Handle bit-vector datatype (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/bigintcalc\bigintcalc
 .sty
 Package: bigintcalc 2019/12/15 v1.5 Expandable calculations on big integers (HO
 )
@@ -505,30 +505,30 @@ Package hyperref Message: Stopped early.
 
 )
 Package hyperref Info: Driver (autodetected): hpdftex.
- (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
+ (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\hpdftex.def
 File: hpdftex.def 2025-07-12 v7.01o Hyperref driver for pdfTeX
 \Fld@listcount=\count329
 \c@bookmark@seq@number=\count330
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/rerunfilecheck\rerunfil
 echeck.sty
 Package: rerunfilecheck 2025-06-21 v1.11 Rerun checks for auxiliary files (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/uniquecounter\uniquec
 ounter.sty
 Package: uniquecounter 2019/12/15 v1.4 Provide unlimited unique counter (HO)
 )
 Package uniquecounter Info: New unique counter `rerunfilecheck' on input line 2
 84.
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaserequir
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaserequir
 es.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecompat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecompat
 ibility.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasefont.s
-ty (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasefont.s
+ty (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amssymb.sty
 Package: amssymb 2013/01/14 v3.01 AMS font symbols
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\amsfonts.sty
 Package: amsfonts 2013/01/14 v3.01 Basic AMSFonts support
 \@emptytoks=\toks29
 \symAMSa=\mathgroup4
@@ -537,41 +537,41 @@ LaTeX Font Info:    Redeclaring math symbol \hbar on input line 98.
 LaTeX Font Info:    Overwriting math alphabet `\mathfrak' in version `bold'
 (Font)                  U/euf/m/n --> U/euf/b/n on input line 106.
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\sansmath
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/sansmathaccent\sansmath
 accent.sty
 Package: sansmathaccent 2020/01/31
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile.st
 y
 Package: scrlfile 2026/02/02 v3.49.2 KOMA-Script package (file load hooks)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlfile-ho
 ok.sty
 Package: scrlfile-hook 2026/02/02 v3.49.2 KOMA-Script package (using LaTeX hook
 s)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/koma-script\scrlogo.sty
 Package: scrlogo 2026/02/02 v3.49.2 KOMA-Script package (logo)
 )))))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetransl
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetransl
 ator.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator.s
 ty
 Package: translator 2021-05-31 v1.12d Easy translation of strings in LaTeX
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemisc.s
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasemisc.s
 ty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetwoscr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetwoscr
 eens.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoverla
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseoverla
 y.sty
 \beamer@argscount=\count331
 \beamer@lastskipcover=\skip52
 \beamer@trivlistdepth=\count332
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetitle.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetitle.
 sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasesectio
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasesectio
 n.sty
 \c@lecture=\count333
 \c@part=\count334
@@ -579,7 +579,7 @@ n.sty
 \c@subsection=\count336
 \c@subsubsection=\count337
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframe.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframe.
 sty
 \beamer@framebox=\box68
 \beamer@frametitlebox=\box69
@@ -596,11 +596,11 @@ sty
 \framewidth=\dimen280
 \c@framenumber=\count341
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseverbat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseverbat
 im.sty
 \beamer@verbatimfileout=\write4
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframes
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframes
 ize.sty
 \beamer@splitbox=\box71
 \beamer@autobreakcount=\count342
@@ -608,26 +608,26 @@ ize.sty
 \beamer@frametitletoks=\toks31
 \beamer@framesubtitletoks=\toks32
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframec
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseframec
 omponents.sty
 \beamer@colheight=\skip57
 \beamer@footins=\box72
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecolor.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasecolor.
 sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenotes.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenotes.
 sty
 \beamer@frameboxcopy=\box73
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetoc.st
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetoc.st
 y)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetempla
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetempla
 tes.sty
 \beamer@sbttoks=\toks33
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseauxtem
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseauxtem
 plates.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseboxes.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaseboxes.
 sty
 \bmb@box=\box74
 \bmb@colorbox=\box75
@@ -641,9 +641,9 @@ sty
 )
 \beamer@blockheadheight=\dimen289
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaselocals
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbaselocals
 tructure.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tools\enumerate.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tools\enumerate.sty
 Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \@enLab=\toks34
 )
@@ -653,32 +653,32 @@ Package: enumerate 2023/07/04 v3.00 enumerate extensions (DPC)
 \abovecaptionskip=\skip59
 \belowcaptionskip=\skip60
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
 tion.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasenaviga
 tionsymbols.tex)
 \beamer@section@min@dim=\dimen290
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetheore
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasetheore
 ms.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsmath.sty
 Package: amsmath 2025/07/09 v2.17z AMS math features
 \@mathmargin=\skip61
 
 For additional information on amsmath, use the `?' option.
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amstext.sty
 Package: amstext 2024/11/17 v2.01 AMS text
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsgen.sty
 File: amsgen.sty 1999/11/30 v2.0 generic functions
 \@emptytoks=\toks35
 \ex@=\dimen291
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsbsy.sty
 Package: amsbsy 1999/11/29 v1.2d Bold Symbols
 \pmbraise@=\dimen292
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsmath\amsopn.sty
 Package: amsopn 2022/04/08 v2.04 operator names
 )
 \inf@bad=\count345
@@ -729,7 +729,7 @@ LaTeX Info: Redefining \Relbar on input line 970.
 LaTeX Info: Redefining \[ on input line 2950.
 LaTeX Info: Redefining \] on input line 2951.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amscls\amsthm.sty
 Package: amsthm 2020/05/29 v2.20.6
 \thm@style=\toks40
 \thm@bodyfont=\toks41
@@ -743,24 +743,24 @@ Package: amsthm 2020/05/29 v2.20.6
 )
 \c@theorem=\count357
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasethemes
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerbasethemes
 .sty))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemedefau
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemedefau
 lt.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemed
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemed
 efault.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
 default.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
 default.sty
 \beamer@dima=\dimen300
 \beamer@dimb=\dimen301
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
 default.sty))) (estruturaApresentacao.sty
 Package: estruturaApresentacao 2023/12/04 Modelo para Apresentações
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/lm\lmodern.sty
 Package: lmodern 2015/05/01 v1.6.1 Latin Modern Fonts
 LaTeX Font Info:    Overwriting symbol font `operators' in version `normal'
 (Font)                  OT1/cmr/m/n --> OT1/lmr/m/n on input line 22.
@@ -795,20 +795,20 @@ LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  OT1/cmtt/m/n --> OT1/lmtt/m/n on input line 38.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 LaTeX Font Info:    Trying to load font information for T1+lmss on input line 1
 16.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/lm\t1lmss.fd
 File: t1lmss.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\inputenc.sty
 Package: inputenc 2024/02/08 v1.3d Input encoding file
 \inpenc@prehook=\toks46
 \inpenc@posthook=\toks47
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/babel\babel.sty
 Package: babel 2025/12/11 v25.17 The multilingual framework for LuaLaTeX, pdfLa
 TeX and XeLaTeX
 \babel@savecnt=\count358
@@ -829,7 +829,7 @@ on input line 2101.
 \U@D=\dimen302
 \l@unhyphenated=\language79
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/babel\txtbabel.def)
 \bbl@readstream=\read3
 LaTeX Info: Redefining \textlatin on input line 3963.
 \bbl@dirlevel=\count359
@@ -840,11 +840,11 @@ Package babel Info: Configuration files are deprecated, as
 *************************************
 * Local config file bblopts.cfg used
 *
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/arabi\bblopts.cfg
 File: bblopts.cfg 2005/09/08 v0.1 add Arabic and Farsi to "declared" options of
  babel
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/babel/locale/invalid\
 babel-brazil.tex)
 
 Package babel Warning: Name 'brazil' is deprecated.
@@ -854,17 +854,17 @@ Package babel Warning: Name 'brazil' is deprecated.
 Package babel Info: Importing font and identification data for brazil
 (babel)             from babel-pt-BR.ini. Reported on input line 4320.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\brazilia
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/babel-portuges\brazilia
 n.ldf
 Language: portuges 2026/01/24 v1.2u Portuguese support from the babel system
 Package babel Info: Hyphen rules for 'brazil' set to \l@portuguese
 (babel)             (\language56). Reported on input line 100.
 Package babel Info: Making " an active character on input line 132.
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/colortbl\colortbl.sty
 Package: colortbl 2026/05/01 v1.0l Color table columns (DPC)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tools\array.sty
 Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \col@sep=\dimen303
 \ar@mcellbox=\box78
@@ -878,7 +878,7 @@ Package: array 2025/09/25 v2.6n Tabular extension package (FMi)
 \minrowclearance=\skip69
 \rownum=\count360
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.sty
 Package: microtype 2026/03/01 v3.2d Micro-typographical refinements (RS)
 \MT@toks=\toks50
 \MT@tempbox=\box80
@@ -893,7 +893,7 @@ LaTeX Info: Redefining \microtypecontext on input line 2053.
 LaTeX Info: Redefining \textmicrotypecontext on input line 2070.
 \MT@listname@count=\count362
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype-pdf
 tex.def
 File: microtype-pdftex.def 2026/03/01 v3.2d Definitions specific to pdftex (RS)
 
@@ -903,17 +903,17 @@ LaTeX Info: Redefining \lslig on input line 944.
 )
 Package microtype Info: Loading configuration file microtype.cfg.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/microtype\microtype.cfg
 File: microtype.cfg 2026/03/01 v3.2d microtype main configuration file (RS)
 )
 LaTeX Info: Redefining \microtypesetup on input line 3065.
-) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/subfig\subfig.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/subfig\subfig.sty
 Package: subfig 2005/06/28 ver: 1.3 subfig package
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption3.sty
 Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@tempdima=\dimen306
 \captionmargin=\dimen307
@@ -925,7 +925,7 @@ Package: caption3 2023/07/31 v2.4d caption3 kernel (AR)
 \caption@hangindent=\dimen313
 Package caption Info: beamer document class detected.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption-beamer.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/caption\caption-beamer.
 sto
 File: caption-beamer.sto 2022/01/06 v2.0c Adaption of the caption package to th
 e beamer document classes (AR)
@@ -949,20 +949,20 @@ Package caption Info: Hyperref support is turned off
 \sf@top=\skip74
 \sf@bottom=\skip75
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/placeins\placeins.sty
 Package: placeins 2005/04/18  v 2.2
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/multirow\multirow.sty
 Package: multirow 2024/11/12 v2.9 Span multiple rows of a table
 \multirow@colwidth=\skip76
 \multirow@cntb=\count371
 \multirow@dima=\skip77
 \bigstrutjot=\dimen315
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\rotating.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\rotating.sty
 Package: rotating 2025/01/14 v2.16e rotated objects in LaTeX
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\ifthen.sty
 Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 )
 \c@r@tfl@t=\count372
@@ -971,34 +971,34 @@ Package: ifthen 2024/03/16 v1.1e Standard LaTeX ifthen package (DPC)
 \rot@float@box=\box81
 \rot@mess@toks=\toks52
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/chemfig\chemfig.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/chemfig\chemfig.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/frontendlayer\tikz.
 sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/basiclayer\pgf.sty
 Package: pgf 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 shapes.code.tex
 File: pgfmoduleshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodeparttextbox=\box82
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 plot.code.tex
 File: pgfmoduleplot.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-0-65.sty
 Package: pgfcomp-version-0-65 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@nodesepstart=\dimen316
 \pgf@nodesepend=\dimen317
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/compatibility\pgfco
 mp-version-1-18.sty
 Package: pgfcomp-version-1-18 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgffor.st
 y
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/utilities\pgffor.
 code.tex
 Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 \pgffor@iter=\dimen318
@@ -1006,11 +1006,11 @@ Package: pgffor 2025-08-29 v3.1.11a (3.1.11a)
 \pgffor@stack=\toks53
 \pgffor@toks=\toks54
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z\tikz.code.tex
 Package: tikz 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryplothandlers.code.tex
 File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@plot@mark@count=\count373
@@ -1033,7 +1033,7 @@ File: pgflibraryplothandlers.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \tikznumberofcurrentchild=\count376
 \tikz@fig@count=\count377
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 matrix.code.tex
 File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfmatrixcurrentrow=\count378
@@ -1042,21 +1042,21 @@ File: pgfmodulematrix.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
 \tikz@expandcount=\count381
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarytopaths.code.tex
 File: tikzlibrarytopaths.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/chemfig\chemfig.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/simplekv\simplekv.tex
-Package: simplekv 2025/06/15 v0.32 Simple keyval package (CT)
-)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/chemfig\chemfig.tex
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryarrows.meta.code.tex
 File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfarrowinset=\dimen329
 \pgfarrowlength=\dimen330
 \pgfarrowwidth=\dimen331
 \pgfarrowlinewidth=\dimen332
+)
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/simplekv\simplekv.tex
+Package: simplekv 2025/06/15 v0.32 Simple keyval package (CT)
 )
 \CF_cnt_atomgroup=\count382
 \CF_cnt_group=\count383
@@ -1079,9 +1079,8 @@ File: pgflibraryarrows.meta.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \CF_toks_subst=\toks55
 \CF_write=\write5
 )
-Package: chemfig 2026/09/19 v1.82 Draw molecule with an easy syntax (CT)
-)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
+Package: chemfig 2026/11/14 v1.84 Draw molecule with an easy syntax (CT)
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tools\tabularx.sty
 Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@col@width=\dimen337
 \TX@old@table=\dimen338
@@ -1090,8 +1089,7 @@ Package: tabularx 2023/12/11 v2.12a `tabularx' package (DPC)
 \TX@delta=\dimen341
 \TX@cols=\count390
 \TX@ftn=\toks56
-)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/booktabs\booktabs.sty
 Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \heavyrulewidth=\dimen342
 \lightrulewidth=\dimen343
@@ -1110,16 +1108,15 @@ Package: booktabs 2020/01/12 v1.61803398 Publication quality tables
 \@thisruleclass=\count393
 \@lastruleclass=\count394
 \@thisrulewidth=\dimen354
-)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/bigints\bigints.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/bigints\bigints.sty
 Package: bigints 2010/02/15 Writing big integrals
 Package bigints Info: This is Bigints by Merciadri Luca. on input line 5.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/listingsutf8\listingsut
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/listingsutf8\listingsut
 f8.sty
 Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.sty
 \lst@mode=\count395
 \lst@gtempboxa=\box93
 \lst@token=\toks57
@@ -1133,16 +1130,16 @@ Package: listingsutf8 2019-12-10 v1.5 Allow UTF-8 in listings input (HO)
 \lst@lineno=\count400
 \lst@maxwidth=\dimen358
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstpatch.sty
 File: lstpatch.sty 2025/11/14 1.11b (Carsten Heinz)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/listings\lstmisc.sty
 File: lstmisc.sty 2025/11/14 1.11b (Carsten Heinz)
 \c@lstnumber=\count401
 \lst@skipnumbers=\count402
 \lst@framebox=\box94
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/listings\listings.cfg
 File: listings.cfg 2025/11/14 1.11b listings configuration
 ))
 Package: listings 2025/11/14 1.11b (Carsten Heinz)
@@ -1152,9 +1149,9 @@ Package: listings 2025/11/14 1.11b (Carsten Heinz)
     but found:
         2025/11/14 1.11b (Carsten Heinz)
     so I'm assuming it got fixed.
-) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pdfpages.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pdfpages.sty
 Package: pdfpages 2026/03/30 v0.6h Insert pages of external PDF documents (AM)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tools\calc.sty
 Package: calc 2025/03/01 v4.3b Infix arithmetic (KKT,FJ)
 \calc@Acount=\count403
 \calc@Bcount=\count404
@@ -1167,7 +1164,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count405
 \calc@Cskip=\skip82
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/eso-pic\eso-pic.sty
 Package: eso-pic 2026/05/31 v3.0e eso-pic (RN)
 \ESO@tempdima=\dimen361
 \ESO@tempdimb=\dimen362
@@ -1176,7 +1173,7 @@ Package: eso-pic 2026/05/31 v3.0e eso-pic (RN)
 \AM@pageheight=\dimen364
 \AM@fboxrule=\dimen365
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pppdftex.def
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pdfpages\pppdftex.def
 File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 )
 \pdfpages@includegraphics@status=\count406
@@ -1187,18 +1184,18 @@ File: pppdftex.def 2026/03/30 v0.6h Pdfpages driver for pdfTeX (AM)
 \AM@lof@heading=\toks60
 \c@AM@survey=\count408
 \AM@templatesizebox=\box96
-) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/multirow\bigstrut.sty
+) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/multirow\bigstrut.sty
 Package: bigstrut 2024/11/12 v2.9 Provide larger struts in tabulars
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemesplit
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemesplit
 .sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
 whale.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
 split.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemes
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerfontthemes
 tructurebold.sty))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfpages.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgf/utilities\pgfpages.
 sty
 Package: pgfpages 2011/01/05 ver 0.02
 \pgf@logicalpages=\count409
@@ -1211,40 +1208,40 @@ Package: pgfpages 2011/01/05 ver 0.02
 \pgfphysicalwidth=\dimen367
 \pgfpages@shipoutbox=\box97
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\backref.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/hyperref\backref.sty
 Package: backref 2025-06-21 v1.45 Bibliographical back referencing
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide\tkz-euclide
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide\tkz-euclide
 .sty
 2026/10/16 5.14c tkz-euclide.sty
 Package: tkz-euclide  2026/10/16 5.14c for pure Euclidean Geometry 
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryangles.code.tex
 File: tikzlibraryangles.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryarrows.code.tex
 File: tikzlibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryarrows.code.tex
 File: pgflibraryarrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \arrowsize=\dimen368
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarybackgrounds.code.tex
 File: tikzlibrarybackgrounds.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgf@layerbox@background=\box98
 \pgf@layerboxsaved@background=\box99
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarycalc.code.tex
 File: tikzlibrarycalc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/modules\pgfmodule
 decorations.code.tex
 \pgfdecoratedcompleteddistance=\dimen369
 \pgfdecoratedremainingdistance=\dimen370
@@ -1257,89 +1254,89 @@ decorations.code.tex
 )
 \tikz@lib@dec@box=\box100
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.markings.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
 ions\pgflibrarydecorations.markings.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.pathreplacing.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
 ions\pgflibrarydecorations.pathreplacing.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.shapes.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
 ions\pgflibrarydecorations.shapes.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.text.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
 ions\pgflibrarydecorations.text.code.tex
 \pgf@lib@dec@text@box=\box101
 )
 \tikz@lib@dec@te@box=\box102
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarydecorations.pathmorphing.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/decorat
 ions\pgflibrarydecorations.pathmorphing.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryintersections.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryintersections.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryfpu.code.tex)
 \pgf@intersect@solutions=\count416
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarymath.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryfpu.code.tex)
 \tikz@math@for@depth=\count417
 \tikz@math@dimen=\dimen376
 \tikz@math@toks=\toks61
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryplotmarks.code.tex
 File: tikzlibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries\pgflibr
 aryplotmarks.code.tex
 File: pgflibraryplotmarks.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarypositioning.code.tex
 File: tikzlibrarypositioning.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryquotes.code.tex
 File: tikzlibraryquotes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.misc.code.tex
 File: tikzlibraryshapes.misc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.misc.code.tex
 File: pgflibraryshapes.misc.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibrarythrough.code.tex
 File: tikzlibrarythrough.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xfp\xfp.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xfp\xfp.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/l3kernel\expl3.sty
 Package: expl3 2025-12-24 L3 programming layer (loader) 
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/l3backend\l3backend-pdf
 tex.def
 File: l3backend-pdftex.def 2025-10-09 L3 backend support: PDF output (pdfTeX)
 \l__color_backend_stack_int=\count418
 ))
 Package: xfp 2025-10-09 L3 Floating point unit
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/xpatch\xpatch.sty
 Package: xpatch 2020/03/25 v0.3a Extending etoolbox patching commands
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/l3packages/xparse\xpars
 e.sty
 Package: xparse 2025-10-09 L3 Experimental document command parser
 ))
@@ -1358,186 +1355,186 @@ Package: xparse 2025-10-09 L3 Experimental document command parser
 
 Local configuration file tkz-euclide.cfg found and used
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide\tkz-euclide
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide\tkz-euclide
 .cfg
 2026/10/16 5.14c tkz-euclide.cfg
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-base.tex
 2026/10/16 5.14c tkz-tools-eu-base.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-utilities.tex
 2026/10/16 5.14c tkz-tools-eu-utilities.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-BB.tex
 2026/10/16 5.14c tkz-obj-eu-BB.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-grids.tex
 2026/10/16 5.14c tkz-obj-eu-grids.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/libs\tkz-li
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/libs\tkz-li
 b-eu-marks.tex
 2026/10/16 5.14c tkz-lib-eu-marks.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-text.tex
 2026/10/16 5.14c tkz-tools-eu-text.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/libs\tkz-li
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/libs\tkz-li
 b-eu-shape.tex
 2026/10/16 5.14c tkz-lib-eu-shape.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-axesmin.tex
 2026/10/16 5.14c tkz-obj-eu-axesmin
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-colors.tex
 2026/10/16 5.14c tkz-tools-eu-colors
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points.tex
 2026/10/16 5.14c tkz-obj-eu-points.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-points.tex
 2026/10/16 5.14c tkz-draw-eu-points.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points.tex
 2026/10/16 5.14c tkz-obj-eu-points.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points-by.tex
 2026/10/16 5.14c tkz-tools-eu-points-by.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-math.tex
 2026/10/16 5.14c tkz-tools-eu-math.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-intersections.tex
 2026/10/16 5.14c tkz-tools-eu-intersections.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points-with.tex
 2026/10/16 5.14c tkz-obj-eu-points-with.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points-spc.tex
 2026/10/16 5.14c tkz-obj-el-points.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/tools\tkz-t
 ools-eu-angles.tex
 2026/10/16 5.14c tkz-tools-eu-angles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-circles.tex
 2026/10/16 5.14c tkz-obj-eu-circles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-circles-by.tex
 2026/10/16 5.14c tkz-obj-eu-circles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-points-rnd.tex
 2026/10/16 5.14c tkz-obj-eu-points-rnd.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-lines.tex
 2026/10/16 5.14c tkz-obj-eu-lines.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-polygons.tex
 2026/10/16 5.14c tkz-obj-eu-polygons.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/obj\tkz-obj
 -eu-triangles.tex
 2026/10/16 5.14c tkz-obj-eu-triangles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-lines.tex
 2026/10/16 5.14c tkz-obj-eu-draw-lines.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-circles.tex
 2026/10/16 5.14c tkz-obj-eu-draw-circles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-ellipses.tex
 2026/10/16 5.14c tkz-obj-eu-draw-ellipses.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-polygons.tex
 2026/10/16 5.14c tkz-obj-eu-polygons.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-arcs.tex
 2026/10/16 5.14c tkz-tool-eu-arcs.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-angles.tex
 2026/10/16 5.14c tkz-tool-eu-angles.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-sectors.tex
 2026/10/16 5.14c tkz-obj-eu-sectors.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-compass.tex
 2026/10/16 5.14c tkz-obj-eu-compass.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-show.tex
 2026/10/16 5.14c tkz-obj-eu-show.tex
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/tkz-euclide/drawings\tk
 z-draw-eu-protractor.tex
 2026/10/16 5.14c tkz-obj-eu-protractor.tex
-)) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/caladea\caladea.sty
+)) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/caladea\caladea.sty
 Package: caladea 2022/09/30 (Bob Tennent) Supports Caladea fonts for LaTeX, pdf
 LaTeX, luaLaTeX and xeLaTeX.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifxetex.sty
 Package: ifxetex 2019/10/25 v0.7 ifxetex legacy package. Use iftex instead.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifluatex.sty
 Package: ifluatex 2019/10/25 v1.5 ifluatex legacy package. Use iftex instead.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/xkeyval\xkeyval.sty
 Package: xkeyval 2022/06/16 v2.9 package option processing (HA)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkeyval.tex
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/xkeyval\xkvutils.tex
 \XKV@toks=\toks62
 \XKV@tempa@toks=\toks63
 )
 \XKV@depth=\count420
 File: xkeyval.tex 2014/12/03 v2.7a key=value parser (HA)
-)) (C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
+)) (C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\textcomp.sty
 Package: textcomp 2024/04/24 v2.1b Standard LaTeX package
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/carlito\carlito.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/carlito\carlito.sty
 Package: carlito 2022/10/05 (Bob Tennent) Supports Carlito fonts for LaTeX, pdf
 LaTeX, luaLaTeX and xeLaTeX.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/base\fontenc.sty
 Package: fontenc 2025/07/18 v2.1d Standard LaTeX package
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/fontaxes\fontaxes.sty
 Package: fontaxes 2026-01-02 v2.0.2 Font selection axes (deprecated)
 Applying: [2024-11-01] Use figureversions if present on input line 74.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\figureve
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/figureversions\figureve
 rsions.sty
 Package: figureversions 2025-04-29 v1.0.1 Figure versions
 )
 Already applied: [0000-00-00] Fall back to v1 on input line 76.
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/newfloat\newfloat.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/newfloat\newfloat.sty
 Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
 Package newfloat Info: Unsupported document class, or \@chapter 
 (newfloat)             was already redefined by another package.
@@ -1547,12 +1544,12 @@ Package newfloat Info: \Hy@org@chapter = undefined.
 Package newfloat Info: \algocf@original@chapter = undefined.
 Package newfloat Info: `rotating' package detected.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2cite.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2cite.sty
 Package: abntex2cite 2018/11/24 v-1.9.7 abnTeX2
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2abrev.st
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/abntex2\abntex2abrev.st
 y)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/setspace\setspace.sty
 Package: setspace 2022/12/04 v6.7b set line spacing
 )
 \bibindent=\skip83
@@ -1561,10 +1558,10 @@ Package: setspace 2022/12/04 v6.7b set line spacing
 \c@ABCIaux=\count421
 \c@ABCImax=\count422
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifpdf.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/iftex\ifpdf.sty
 Package: ifpdf 2019/10/25 v3.4 ifpdf legacy package. Use iftex instead.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/relsize\relsize.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/relsize\relsize.sty
 Package: relsize 2013/03/29 ver 4.1
 )
 \biblabelsep=\skip86
@@ -1572,15 +1569,15 @@ LaTeX Info: Redefining \newblock on input line 591.
 LaTeX Info: Redefining \cite on input line 618.
 \ABCItoken=\toks64
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryautomata.code.tex
 File: tikzlibraryautomata.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.multipart.code.tex
 File: tikzlibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.multipart.code.tex
 File: pgflibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodepartlowerbox=\box103
@@ -1604,45 +1601,45 @@ File: pgflibraryshapes.multipart.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 \pgfnodepartsixbox=\box121
 \pgfnodepartfivebox=\box122
 )))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.code.tex
 File: tikzlibraryshapes.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.geometric.code.tex
 File: tikzlibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.geometric.code.tex
 File: pgflibraryshapes.geometric.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.symbols.code.tex
 File: tikzlibraryshapes.symbols.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.symbols.code.tex
 File: pgflibraryshapes.symbols.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.arrows.code.tex
 File: tikzlibraryshapes.arrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.arrows.code.tex
 File: pgflibraryshapes.arrows.code.tex 2025-08-29 v3.1.11a (3.1.11a)
 ))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/frontendlayer/tik
 z/libraries\tikzlibraryshapes.callouts.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgf/libraries/shapes\
 pgflibraryshapes.callouts.code.tex)))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemeDarms
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerthemeDarms
 tadt.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beameroutertheme
 smoothbars.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamerinnertheme
 rounded.sty)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/beamer\beamercolortheme
 orchid.sty))
 Package newfloat Info: New float `quadro' with options ` fileext = qos , listna
 me = {Lista de Quadros} , name = Quadro ' on input line 196.
@@ -1650,14 +1647,14 @@ me = {Lista de Quadros} , name = Quadro ' on input line 196.
 \newfloat@ftype=\count424
 Package newfloat Info: float type `quadro'=8 on input line 196.
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.rev
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pgfplots\pgfplots.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.rev
 ision.tex)
 Package: pgfplots 2021/05/15 v1.18.1 Data Visualization (1.18.1)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.cod
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.cod
 e.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscore
 .code.tex
 \t@pgfplots@toka=\toks65
 \t@pgfplots@tokb=\toks66
@@ -1666,75 +1663,75 @@ e.tex
 \c@pgfplots@coordindex=\count425
 \c@pgfplots@scanlineindex=\count426
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplots
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgfplots
 sysgeneric.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgfplot
 slibrary.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
 ib\pgfplotsoldpgfsupp_loader.code.tex
 Package pgfplots: loading complementary utilities for your pgf version...
 \t@pgf@toka=\toks68
 \t@pgf@tokb=\toks69
 \t@pgf@tokc=\toks70
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/oldpgfcompat
 ib\pgfplotsoldpgfsupp_pgfutil-common-lists.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 sutil.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
 e\pgfplotsliststructure.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
 e\pgfplotsliststructureext.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
 e\pgfplotsarray.code.tex
 \c@pgfplotsarray@tmp=\count427
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
 e\pgfplotsmatrix.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgf
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/numtable\pgf
 plotstableshared.code.tex
 \c@pgfplotstable@counta=\count428
 \t@pgfplotstable@a=\toks71
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/liststructur
 e\pgfplotsdeque.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 sbinary.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 sbinary.data.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 sutil.verb.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibr
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\pgflibr
 arypgfplots.surfshading.code.tex
 \c@pgfplotslibrarysurf@no=\count429
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibra
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/sys\pgflibra
 rypgfplots.surfshading.pgfsys-pdftex.def)))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 scolormap.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/util\pgfplot
 scolor.code.tex))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstac
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsstac
 kedplots.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplot
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsplot
 handlers.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
 plothandler.code.tex
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotsmesh
 plotimage.code.tex)))
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.sca
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.sca
 ling.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoor
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotscoor
 dprocessing.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.err
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.err
 orbars.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.mar
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.mar
 kers.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotstick
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplotstick
 s.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.pat
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots\pgfplots.pat
 hs.code.tex)
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlib
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/generic/pgfplots/libs\tikzlib
 rarypgfplots.contourlua.code.tex)
 \pgfplots@numplots=\count430
 \pgfplots@xmin@reg=\dimen389
@@ -1747,7 +1744,7 @@ rarypgfplots.contourlua.code.tex)
 LaTeX Font Info:    Trying to load font information for T1+Crlt-OsF on input li
 ne 16.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/carlito\t1crlt-osf.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/carlito\t1crlt-osf.fd
 File: T1Crlt-OsF.fd 2022/10/05 (autoinst) Font definitions for T1/Crlt-OsF.
 )
 (template.aux
@@ -1810,7 +1807,7 @@ LaTeX Font Info:    ... okay on input line 16.
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/context/base/mkii\supp-pdf.mk
 ii
 [Loading MPS to PDF converter (version 2006.09.02).]
 \scratchcounter=\count431
@@ -1825,13 +1822,13 @@ ii
 \makeMPintoPDFobject=\count436
 \everyMPtoPDFconversion=\toks73
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/epstopdf-pkg\epstopdf-b
 ase.sty
 Package: epstopdf-base 2020-01-24 v2.11 Base part for package epstopdf
 Package epstopdf-base Info: Redefining graphics rule for `.eps' on input line 4
 85.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/00miktex\epstopdf-sys.c
 fg
 File: epstopdf-sys.cfg 2021/03/18 v2.0 Configuration of epstopdf for MiKTeX
 ))
@@ -1891,27 +1888,27 @@ LaTeX Font Info:    Overwriting math alphabet `\mathit' in version `bold'
 LaTeX Font Info:    Overwriting math alphabet `\mathtt' in version `bold'
 (Font)                  T1/lmtt/m/n --> T1/lmtt/b/n on input line 16.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
 asic-dictionary-English.dict
 Dictionary: translator-basic-dictionary, Language: English 
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-b
 ibliography-dictionary-English.dict
 Dictionary: translator-bibliography-dictionary, Language: English 
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-e
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-e
 nvironment-dictionary-English.dict
 Dictionary: translator-environment-dictionary, Language: English 
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-m
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-m
 onths-dictionary-English.dict
 Dictionary: translator-months-dictionary, Language: English 
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-n
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-n
 umbers-dictionary-English.dict
 Dictionary: translator-numbers-dictionary, Language: English 
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-t
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/translator\translator-t
 heorem-dictionary-English.dict
 Dictionary: translator-theorem-dictionary, Language: English 
 )
@@ -1943,15 +1940,15 @@ Package caption Info: rotating package is loaded.
 Package caption Info: End \AtBeginDocument code.
 \c@lstlisting=\count437
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape.sty
 Package: pdflscape 2022-10-27 v0.13 Display of landscape pages in PDF
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/pdflscape\pdflscape-nom
 etadata.sty
 Package: pdflscape-nometadata 2022-10-28 v0.13 Display of landscape pages in PD
 F (HO)
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/graphics\lscape.sty
 Package: lscape 2020/05/28 v3.02 Landscape Pages (DPC)
 )
 Package pdflscape Info: Auto-detected driver: pdftex on input line 81.
@@ -1971,8 +1968,8 @@ Package pdftex.def Info: imagens/capa.png  used on input line 13.
 (pdftex.def)             Requested size: 456.0974pt x 256.55478pt.
  [1
 
-{C:/Users/luann/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/luan
-n/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/carlito/crlt_hsqwq5.enc} <./ima
+{C:/Users/keila/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map}{C:/Users/keil
+a/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/carlito/crlt_hsqwq5.enc} <./ima
 gens/capa.png>] (template.toc)
 <imagens/logo.png, id=151, 353.32pt x 126.4725pt>
 File: imagens/logo.png Graphic file (type png)
@@ -1985,7 +1982,7 @@ Package pdftex.def Info: imagens/logo.png  used on input line 20.
 LaTeX Font Info:    Trying to load font information for TS1+Crlt-OsF on input l
 ine 13.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/carlito\ts1crlt-osf.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/carlito\ts1crlt-osf.fd
 File: TS1Crlt-OsF.fd 2022/10/05 (autoinst) Font definitions for TS1/Crlt-OsF.
 )
 Package microtype Info: Loading generic protrusion settings for font family
@@ -1998,148 +1995,153 @@ Package pdftex.def Info: imagens/logo.png  used on input line 13.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
 [3
 
-{C:/Users/luann/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/carlito/crlt_j4hw
+{C:/Users/keila/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/carlito/crlt_j4hw
 eq.enc}]
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 38.
+Package pdftex.def Info: imagens/logo.png  used on input line 37.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
  [4
 
 ]) (03Evolucao.tex
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 24.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [5
-
-]
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 40.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [6
-
-]
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 54.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [7
-
-]
-<imagens/grad-antigo.png, id=549, 1205.50375pt x 465.74pt>
-File: imagens/grad-antigo.png Graphic file (type png)
-<use imagens/grad-antigo.png>
-Package pdftex.def Info: imagens/grad-antigo.png  used on input line 66.
-(pdftex.def)             Requested size: 241.09648pt x 93.14635pt.
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 66.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [8
-
- <./imagens/grad-antigo.png>]
-<imagens/grad-cam-certo.png, id=612, 692.5875pt x 304.13625pt>
-File: imagens/grad-cam-certo.png Graphic file (type png)
-<use imagens/grad-cam-certo.png>
-Package pdftex.def Info: imagens/grad-cam-certo.png  used on input line 76.
-(pdftex.def)             Requested size: 207.77785pt x 91.24158pt.
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 76.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
-
-[9
-
- <./imagens/grad-cam-certo.png>]
-<imagens/grad-cam-falha.png, id=675, 915.42pt x 403.5075pt>
-File: imagens/grad-cam-falha.png Graphic file (type png)
-<use imagens/grad-cam-falha.png>
-Package pdftex.def Info: imagens/grad-cam-falha.png  used on input line 86.
-(pdftex.def)             Requested size: 274.62811pt x 121.05318pt.
-
-Overfull \vbox (9.22722pt too high) detected at line 86
- []
-
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 86.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
-[10
-
- <./imagens/grad-cam-falha.png>]
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 99.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [11
-
-]
-File: imagens/logo.png Graphic file (type png)
-<use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 114.
-(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
- [12
-
-]
 LaTeX Font Info:    Trying to load font information for OT1+Crlt-OsF on input l
-ine 153.
+ine 21.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/carlito\ot1crlt-osf.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/carlito\ot1crlt-osf.fd
 File: OT1Crlt-OsF.fd 2022/10/05 (autoinst) Font definitions for OT1/Crlt-OsF.
 )
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `Crlt-OsF' (encoding: OT1).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
-LaTeX Font Info:    Trying to load font information for OML+lmm on input line 1
-53.
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
+LaTeX Font Info:    Trying to load font information for OML+lmm on input line 2
+1.
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/lm\omllmm.fd
 File: omllmm.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMS+lmsy on input line 
-153.
+21.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/lm\omslmsy.fd
 File: omslmsy.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    Trying to load font information for OMX+lmex on input line 
-153.
+21.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/lm\omxlmex.fd
 File: omxlmex.fd 2015/05/01 v1.6.1 Font defs for Latin Modern
 )
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10> on input line 153.
+(Font)              <10.95> on input line 21.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <7> on input line 153.
+(Font)              <8> on input line 21.
 LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <5> on input line 153.
-LaTeX Font Info:    Trying to load font information for U+msa on input line 153
-.
+(Font)              <6> on input line 21.
+LaTeX Font Info:    Trying to load font information for U+msa on input line 21.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
+
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsa.fd
 File: umsa.fd 2013/01/14 v3.01 AMS symbols A
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msa.cfg
 File: mt-msa.cfg 2006/02/04 v1.1 microtype config. file: AMS symbols (a) (RS)
 )
-LaTeX Font Info:    Trying to load font information for U+msb on input line 153
-.
+LaTeX Font Info:    Trying to load font information for U+msb on input line 21.
 
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
+
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/amsfonts\umsb.fd
 File: umsb.fd 2013/01/14 v3.01 AMS symbols B
 )
-(C:\Users\luann\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
+(C:\Users\keila\AppData\Local\Programs\MiKTeX\tex/latex/microtype\mt-msb.cfg
 File: mt-msb.cfg 2005/06/01 v1.0 microtype config. file: AMS symbols (b) (RS)
 )
+<imagens/grad-antigo.png, id=362, 1205.50375pt x 465.74pt>
+File: imagens/grad-antigo.png Graphic file (type png)
+<use imagens/grad-antigo.png>
+Package pdftex.def Info: imagens/grad-antigo.png  used on input line 21.
+(pdftex.def)             Requested size: 199.1693pt x 76.94327pt.
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
-Package pdftex.def Info: imagens/logo.png  used on input line 153.
+Package pdftex.def Info: imagens/logo.png  used on input line 21.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
 
-[13
+[5
+
+ <./imagens/grad-antigo.png>]
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 43.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [6
+
+]
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 59.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [7
+
+]
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 73.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [8
+
+]
+<imagens/grad-cam-certo.png, id=612, 692.5875pt x 304.13625pt>
+File: imagens/grad-cam-certo.png Graphic file (type png)
+<use imagens/grad-cam-certo.png>
+Package pdftex.def Info: imagens/grad-cam-certo.png  used on input line 84.
+(pdftex.def)             Requested size: 207.77785pt x 91.24158pt.
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 84.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [9
+
+ <./imagens/grad-cam-certo.png>]
+<imagens/grad-cam-falha.png, id=675, 915.42pt x 403.5075pt>
+File: imagens/grad-cam-falha.png Graphic file (type png)
+<use imagens/grad-cam-falha.png>
+Package pdftex.def Info: imagens/grad-cam-falha.png  used on input line 94.
+(pdftex.def)             Requested size: 274.62811pt x 121.05318pt.
+
+Overfull \vbox (9.22722pt too high) detected at line 94
+ []
+
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 94.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+[10
+
+ <./imagens/grad-cam-falha.png>]
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 107.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [11
+
+]
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 122.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [12
+
+]
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <10> on input line 161.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <7> on input line 161.
+LaTeX Font Info:    External font `lmex10' loaded for size
+(Font)              <5> on input line 161.
+File: imagens/logo.png Graphic file (type png)
+<use imagens/logo.png>
+Package pdftex.def Info: imagens/logo.png  used on input line 161.
+(pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
+ [13
 
 ]) (04Metodologia.tex
 File: imagens/logo.png Graphic file (type png)
@@ -2148,7 +2150,8 @@ Package pdftex.def Info: imagens/logo.png  used on input line 22.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
  [14
 
-]) (05Resultados.tex
+])
+(05Resultados.tex
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
 Package pdftex.def Info: imagens/logo.png  used on input line 66.
@@ -2170,12 +2173,6 @@ Package pdftex.def Info: imagens/logo.png  used on input line 110.
  [17
 
 ]
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <10.95> on input line 136.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <8> on input line 136.
-LaTeX Font Info:    External font `lmex10' loaded for size
-(Font)              <6> on input line 136.
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
 Package pdftex.def Info: imagens/logo.png  used on input line 136.
@@ -2195,7 +2192,7 @@ Package pdftex.def Info: imagens/logo.png  used on input line 197.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
 [19
 
-{C:/Users/luann/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
+{C:/Users/keila/AppData/Local/Programs/MiKTeX/fonts/enc/dvips/lm/lm-mathit.enc}
 ]) (06Conclusao.tex
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
@@ -2229,7 +2226,7 @@ Package pdftex.def Info: imagens/logo.png  used on input line 10.
 (pdftex.def)             Requested size: 70.66273pt x 25.29404pt.
  [23
 
- <C:/Users/luann/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamericonartic
+ <C:/Users/keila/AppData/Local/Programs/MiKTeX/tex/latex/beamer/beamericonartic
 le.pdf>]
 File: imagens/logo.png Graphic file (type png)
 <use imagens/logo.png>
@@ -2259,18 +2256,18 @@ Package rerunfilecheck Info: File `template.brf' has not changed.
 (rerunfilecheck)             Checksum: D41D8CD98F00B204E9800998ECF8427E;0.
  ) 
 Here is how much of TeX's memory you used:
- 52292 strings out of 467871
- 1225752 string characters out of 5418375
- 1815777 words of memory out of 5000000
- 79764 multiletter control sequences out of 15000+600000
- 860883 words of font info for 221 fonts, out of 8000000 for 9000
+ 52338 strings out of 467871
+ 1226683 string characters out of 5418376
+ 1817637 words of memory out of 5000000
+ 79814 multiletter control sequences out of 15000+600000
+ 860292 words of font info for 218 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
  128i,20n,123p,1190b,2446s stack positions out of 10000i,1000n,20000p,200000b,200000s
-<C:/Users/luann/AppData/Local/Programs/MiKTeX/fonts/type1/google/carlito/Crlt
--Bold.pfb><C:/Users/luann/AppData/Local/Programs/MiKTeX/fonts/type1/google/carl
-ito/Crlt-Regular.pfb><C:/Users/luann/AppData/Local/Programs/MiKTeX/fonts/type1/
+<C:/Users/keila/AppData/Local/Programs/MiKTeX/fonts/type1/google/carlito/Crlt
+-Bold.pfb><C:/Users/keila/AppData/Local/Programs/MiKTeX/fonts/type1/google/carl
+ito/Crlt-Regular.pfb><C:/Users/keila/AppData/Local/Programs/MiKTeX/fonts/type1/
 public/lm/lmmi8.pfb>
-Output written on template.pdf (24 pages, 1464176 bytes).
+Output written on template.pdf (24 pages, 1464492 bytes).
 PDF statistics:
  1604 PDF objects out of 1728 (max. 8388607)
  63 named destinations out of 1000 (max. 500000)
